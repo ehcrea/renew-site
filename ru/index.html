@@ -80,7 +80,7 @@
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-text">
-        <p class="eyebrow">Для iPhone, iPad и Mac</p>
+        <a class="badge" href="#overview"><span class="badge-dot"></span>Новое в 1.4: Обзор<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
         <h1>Больше никаких забытых фильтров.</h1>
         <p class="lead">Renew напоминает, когда пора заменить то, что изнашивается: фильтры для воды, насадки зубных щёток, лезвия бритвы, — и хранит историю каждой замены.</p>
         <div class="cta">
@@ -92,8 +92,19 @@
         </div>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <img class="art-mac" src="../img/ru/mac-detail.jpg" alt="" width="1600" height="1000">
+        <img class="art-mac" src="../img/ru/mac-overview.jpg" alt="" width="1600" height="1000">
         <img class="art-phone" src="../img/ru/iphone-home.jpg" alt="" width="660" height="1434">
+        <div class="ring-card">
+          <svg class="ring" viewBox="0 0 120 120">
+            <circle class="ring-track" cx="60" cy="60" r="50"/>
+            <circle class="ring-fill" cx="60" cy="60" r="50" pathLength="100"/>
+          </svg>
+          <div class="ring-num"><b>92</b><small>дн. осталось</small></div>
+          <div class="ring-label">
+            <strong>Фильтр воды холодильника</strong>
+            <span class="ring-done"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Заменено сегодня</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -101,74 +112,129 @@
   <section class="steps">
     <div class="wrap">
       <ol class="step-list">
-        <li><span class="num">1</span><h3>Добавьте расходники</h3><p>Выберите из более чем 60 готовых предметов с типичными интервалами замены или создайте свой.</p></li>
-        <li><span class="num">2</span><h3>Получите напоминание</h3><p>Уведомление придёт в день срока в выбранное вами время.</p></li>
-        <li><span class="num">3</span><h3>Отметьте в одно касание</h3><p>Отметьте замену, и отсчёт начнётся заново с этого дня.</p></li>
+        <li class="reveal"><span class="num">1</span><h3>Добавьте расходники</h3><p>Выберите из более чем 60 готовых предметов с типичными интервалами замены или создайте свой.</p></li>
+        <li class="reveal"><span class="num">2</span><h3>Получите напоминание</h3><p>Уведомление придёт в день срока в выбранное вами время.</p></li>
+        <li class="reveal"><span class="num">3</span><h3>Отметьте в одно касание</h3><p>Отметьте замену, и отсчёт начнётся заново с этого дня.</p></li>
       </ol>
+    </div>
+  </section>
+
+  <section id="video" class="section video-section">
+    <div class="wrap video-inner">
+      <div class="video-frame reveal">
+        <video id="preview" src="../media/renew-preview.mp4" poster="../media/renew-preview-poster.jpg" muted loop playsinline preload="none" width="444" height="960"></video>
+        <button class="sound" type="button" data-on="Включить звук" data-off="Выключить звук" aria-label="Включить звук" aria-pressed="false">
+          <svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/></svg>
+          <svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>
+        </button>
+      </div>
+      <div class="video-text reveal">
+        <p class="eyebrow">Посмотрите в деле</p>
+        <h2>Renew за 18 секунд</h2>
+        <ul class="ticks">
+          <li>Смахните, чтобы отметить замену</li>
+          <li>Кольцо снова наполняется</li>
+          <li>Добавьте срок в календарь</li>
+          <li>Начните с более чем 60 готовых предметов</li>
+        </ul>
+        <p class="muted">Записано в самом приложении, в демо-режиме.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="track">
+    <div class="wrap">
+      <h2 class="section-title reveal">За чем вы будете следить?</h2>
+      <p class="section-lead reveal">Более 60 готовых предметов с привычными интервалами — от фильтров для воды до щёток стеклоочистителя. Или создайте свои.</p>
+    </div>
+    <div class="marquee" aria-label="За чем вы будете следить?">
+      <ul class="marquee-row"><li><span class="dot" style="background:#30b0c7"></span>Фильтр очистителя воздуха</li><li><span class="dot" style="background:#007aff"></span>Фильтр вентиляции</li><li><span class="dot" style="background:#00c7be"></span>Фильтр увлажнителя</li><li><span class="dot" style="background:#5856d6"></span>Фильтр пылесоса</li><li><span class="dot" style="background:#af52de"></span>Подушки</li><li><span class="dot" style="background:#30b0c7"></span>Фильтр кондиционера</li><li><span class="dot" style="background:#007aff"></span>Фильтр для душа</li><li><span class="dot" style="background:#30b0c7"></span>Очистка лейки душа от накипи</li><li><span class="dot" style="background:#00c7be"></span>Шторка для душа</li><li><span class="dot" style="background:#8e8e93"></span>Ёршик для унитаза</li><li><span class="dot" style="background:#5856d6"></span>Банные полотенца</li><li><span class="dot" style="background:#007aff"></span>Зубная щётка</li><li><span class="dot" style="background:#00c7be"></span>Насадка электрической зубной щётки</li><li><span class="dot" style="background:#8e8e93"></span>Лезвия бритвы</li><li><span class="dot" style="background:#ff2d55"></span>Мочалка</li><li><span class="dot" style="background:#a2845e"></span>Щётка для волос</li><li><span class="dot" style="background:#007aff"></span>Фильтр воды холодильника</li><li><span class="dot" style="background:#30b0c7"></span>Фильтр-кувшин</li><li><span class="dot" style="background:#ffcc00"></span>Кухонная губка</li><li><span class="dot" style="background:#a2845e"></span>Очистка кофемашины от накипи</li><li><span class="dot" style="background:#ff9500"></span>Фильтр кухонной вытяжки</li><li><span class="dot" style="background:#5856d6"></span>Чистка фильтра посудомоечной машины</li><li><span class="dot" style="background:#8e8e93"></span>Щётки стеклоочистителя</li><li><span class="dot" style="background:#34c759"></span>Салонный фильтр</li><li><span class="dot" style="background:#ff9500"></span>Моторное масло</li><li><span class="dot" style="background:#8e8e93"></span>Шины</li><li><span class="dot" style="background:#34c759"></span>Аккумулятор автомобиля</li><li><span class="dot" style="background:#ff9500"></span>Замена масла мотоцикла</li><li><span class="dot" style="background:#8e8e93"></span>Смазка цепи мотоцикла</li><li><span class="dot" style="background:#30b0c7"></span>Воздушный фильтр мотоцикла</li><li><span class="dot" style="background:#ff3b30"></span>Проверка тормозных колодок мотоцикла</li><li><span class="dot" style="background:#5856d6"></span>Шлем</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Фильтр очистителя воздуха</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Фильтр вентиляции</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Фильтр увлажнителя</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Фильтр пылесоса</li><li aria-hidden="true"><span class="dot" style="background:#af52de"></span>Подушки</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Фильтр кондиционера</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Фильтр для душа</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Очистка лейки душа от накипи</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Шторка для душа</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Ёршик для унитаза</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Банные полотенца</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Зубная щётка</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Насадка электрической зубной щётки</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Лезвия бритвы</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>Мочалка</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Щётка для волос</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Фильтр воды холодильника</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Фильтр-кувшин</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>Кухонная губка</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Очистка кофемашины от накипи</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>Фильтр кухонной вытяжки</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Чистка фильтра посудомоечной машины</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Щётки стеклоочистителя</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Салонный фильтр</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>Моторное масло</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Шины</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Аккумулятор автомобиля</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>Замена масла мотоцикла</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Смазка цепи мотоцикла</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Воздушный фильтр мотоцикла</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Проверка тормозных колодок мотоцикла</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Шлем</li></ul>
+      <ul class="marquee-row reverse"><li><span class="dot" style="background:#34c759"></span>Смазка цепи велосипеда</li><li><span class="dot" style="background:#8e8e93"></span>Цепь велосипеда</li><li><span class="dot" style="background:#ff3b30"></span>Тормозные колодки велосипеда</li><li><span class="dot" style="background:#a2845e"></span>Шины велосипеда</li><li><span class="dot" style="background:#007aff"></span>Контактные линзы</li><li><span class="dot" style="background:#34c759"></span>Беговые кроссовки</li><li><span class="dot" style="background:#ff3b30"></span>Проверка огнетушителя</li><li><span class="dot" style="background:#ff3b30"></span>Батарейка датчика дыма</li><li><span class="dot" style="background:#8e8e93"></span>Датчик дыма</li><li><span class="dot" style="background:#ff9500"></span>Датчик угарного газа</li><li><span class="dot" style="background:#ff3b30"></span>Проверка аптечки</li><li><span class="dot" style="background:#ffcc00"></span>Батарейки фонарика</li><li><span class="dot" style="background:#007aff"></span>Чистка фильтра бассейна</li><li><span class="dot" style="background:#34c759"></span>Заточка ножа газонокосилки</li><li><span class="dot" style="background:#30b0c7"></span>Проверка разбрызгивателей</li><li><span class="dot" style="background:#007aff"></span>Полив комнатных растений</li><li><span class="dot" style="background:#34c759"></span>Подкормка растений</li><li><span class="dot" style="background:#ff2d55"></span>Поворот комнатных растений</li><li><span class="dot" style="background:#ff3b30"></span>Проверка на вредителей</li><li><span class="dot" style="background:#00c7be"></span>Обрезка трав</li><li><span class="dot" style="background:#a2845e"></span>Пересадка растений</li><li><span class="dot" style="background:#ffcc00"></span>Фитолампа</li><li><span class="dot" style="background:#af52de"></span>Чернила для принтера</li><li><span class="dot" style="background:#8e8e93"></span>Чистка клавиатуры и мыши</li><li><span class="dot" style="background:#5856d6"></span>Амбушюры наушников</li><li><span class="dot" style="background:#007aff"></span>Проверка резервной копии компьютера</li><li><span class="dot" style="background:#30b0c7"></span>Фильтр поилки-фонтана</li><li><span class="dot" style="background:#a2845e"></span>Наполнитель для кошек (полная замена)</li><li><span class="dot" style="background:#007aff"></span>Фильтр аквариума</li><li><span class="dot" style="background:#ff2d55"></span>Пустышка</li><li><span class="dot" style="background:#00c7be"></span>Соски для бутылочек</li><li><span class="dot" style="background:#8e8e93"></span>Детское автокресло</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Смазка цепи велосипеда</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Цепь велосипеда</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Тормозные колодки велосипеда</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Шины велосипеда</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Контактные линзы</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Беговые кроссовки</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Проверка огнетушителя</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Батарейка датчика дыма</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Датчик дыма</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>Датчик угарного газа</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Проверка аптечки</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>Батарейки фонарика</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Чистка фильтра бассейна</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Заточка ножа газонокосилки</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Проверка разбрызгивателей</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Полив комнатных растений</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Подкормка растений</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>Поворот комнатных растений</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Проверка на вредителей</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Обрезка трав</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Пересадка растений</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>Фитолампа</li><li aria-hidden="true"><span class="dot" style="background:#af52de"></span>Чернила для принтера</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Чистка клавиатуры и мыши</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Амбушюры наушников</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Проверка резервной копии компьютера</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Фильтр поилки-фонтана</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Наполнитель для кошек (полная замена)</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Фильтр аквариума</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>Пустышка</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Соски для бутылочек</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Детское автокресло</li></ul>
+    </div>
+  </section>
+
+  <section id="overview" class="section spotlight">
+    <div class="wrap">
+      <div class="spot reveal">
+        <div class="spot-text">
+          <p class="eyebrow">Новое в 1.4</p>
+          <h2>Всё с первого взгляда</h2>
+          <p>На iPad, Mac и iPhone Duo Обзор показывает, что дальше, что скоро и как часто вы меняете вовремя. Нажмите «Просрочено», «Скоро срок» или «Всё в порядке», чтобы увидеть только эти предметы.</p>
+        </div>
+        <img class="spot-ipad" src="../img/ru/ipad-overview.jpg" alt="Обзор Renew на iPad: следующий предмет, статистика и шкала ближайших замен" loading="lazy" width="1100" height="1467">
+      </div>
+      <div class="spot flip reveal">
+        <div class="spot-text">
+          <p class="eyebrow">Новое в 1.4</p>
+          <h2>Сколько на самом деле прослужило?</h2>
+          <p>У каждого предмета есть график того, сколько прослужила каждая замена, рядом с запланированным интервалом. Теперь вы знаете, действительно ли фильтр нужно менять раз в полгода.</p>
+        </div>
+        <img class="spot-mac" src="../img/ru/mac-detail.jpg" alt="Renew на Mac: предмет с графиком срока службы и историей" loading="lazy" width="1600" height="1000">
+      </div>
     </div>
   </section>
 
   <section id="features" class="section">
     <div class="wrap">
-      <h2 class="section-title">Маленькое приложение — большое спокойствие</h2>
-      <p class="section-lead">Всё, что нужно, чтобы не забывать о фильтрах, насадках и лезвиях, и ничего лишнего.</p>
+      <h2 class="section-title reveal">Маленькое приложение — большое спокойствие</h2>
+      <p class="section-lead reveal">Всё, что нужно, чтобы не забывать о фильтрах, насадках и лезвиях, и ничего лишнего.</p>
       <div class="feature-grid">
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
           <h3>Отметка в одно касание</h3>
           <p>Коснитесь или смахните, чтобы отметить замену сегодняшним днём, или выберите другую дату. Отсчёт начинается со дня фактической замены.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
           <h3>Напоминания под вас</h3>
           <p>Выберите время напоминаний, включите предупреждение за несколько дней до срока и отмечайте замену или откладывайте напоминание прямо из уведомления.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 9 9"/></svg>
           <h3>Всё видно с одного взгляда</h3>
           <p>Кольцо у каждого предмета показывает оставшийся срок службы. Просроченные и скорые замены всегда наверху.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
           <h3>История и статистика</h3>
           <p>Смотрите все прошлые замены, сколько прослужила каждая и средний срок службы.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
           <h3>Синхронизация с iCloud</h3>
           <p>Ваши предметы синхронизируются через ваш личный iCloud. Хотите хранить всё на одном устройстве? Отключите синхронизацию.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
           <h3>Конфиденциальность прежде всего</h3>
           <p>Без учётной записи, рекламы и отслеживания. Ваши данные остаются на ваших устройствах и в вашем iCloud.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="8" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
           <h3>Виджеты</h3>
           <p>Смотрите, что менять дальше, на экране «Домой», экране блокировки или рабочем столе Mac. Коснитесь предмета, чтобы открыть его в Renew. Что-то заменили? Нажмите галочку, чтобы отметить замену, не открывая приложение.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18"/><path d="M6 12h12"/><path d="M10 19h4"/></svg>
           <h3>Категории</h3>
           <p>Распределяйте предметы по категориям — Дом, Кухня, Ванная, Автомобиль, Питомцы и другие — и фильтруйте список одним касанием.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 10h18"/><path d="M8 2v4"/><path d="M16 2v4"/><path d="M12 13v5"/><path d="M9.5 15.5h5"/></svg>
           <h3>Календарь и ссылки на покупку</h3>
           <p>Добавляйте срок замены в календарь и сохраняйте ссылку на магазин для каждой замены.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg>
           <h3>Siri и Быстрые команды</h3>
           <p>Отмечайте замену голосом или спросите «Что менять дальше в Renew». Все действия можно использовать и в своих быстрых командах.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
           <h3>Spotlight</h3>
           <p>Найдите предмет прямо с экрана «Домой» и сразу откройте его в Renew.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg>
           <h3>На вашем языке</h3>
           <p>Renew говорит на 13 языках, включая арабский и русский.</p>
@@ -179,38 +245,38 @@
 
   <section class="showcase">
     <div class="wrap showcase-grid">
-      <figure><img src="../img/ru/iphone-widget.jpg" alt="Виджет Renew «Следующий срок» на экране «Домой» iPhone: фильтр воды холодильника, кухонная губка и лезвия бритвы" loading="lazy" width="660" height="1434"><figcaption>Виджет «Следующий срок» на экране «Домой»</figcaption></figure>
-      <figure><img src="../img/ru/iphone-detail.jpg" alt="Renew показывает насадку электрической зубной щётки, до замены осталось 92 дня" loading="lazy" width="660" height="1434"><figcaption>У каждого предмета свой отсчёт</figcaption></figure>
-      <figure><img src="../img/ru/iphone-add.jpg" alt="Список готовых предметов в Renew, например фильтр очистителя воздуха и фильтр для душа" loading="lazy" width="660" height="1434"><figcaption>Более 60 готовых предметов для старта</figcaption></figure>
-      <figure><img src="../img/ru/iphone-dark.jpg" alt="Renew в тёмном оформлении: фильтр воды холодильника просрочен на 6 дней" loading="lazy" width="660" height="1434"><figcaption>Светлое и тёмное оформление</figcaption></figure>
+      <figure class="reveal"><img src="../img/ru/iphone-widget.jpg" alt="Виджет Renew «Следующий срок» на экране «Домой» iPhone: фильтр воды холодильника, кухонная губка и лезвия бритвы" loading="lazy" width="660" height="1434"><figcaption>Виджет «Следующий срок» на экране «Домой»</figcaption></figure>
+      <figure class="reveal"><img src="../img/ru/iphone-detail.jpg" alt="Renew показывает насадку электрической зубной щётки, до замены осталось 92 дня" loading="lazy" width="660" height="1434"><figcaption>У каждого предмета свой отсчёт</figcaption></figure>
+      <figure class="reveal"><img src="../img/ru/iphone-add.jpg" alt="Список готовых предметов в Renew, например фильтр очистителя воздуха и фильтр для душа" loading="lazy" width="660" height="1434"><figcaption>Более 60 готовых предметов для старта</figcaption></figure>
+      <figure class="reveal"><img src="../img/ru/iphone-dark.jpg" alt="Renew в тёмном оформлении: фильтр воды холодильника просрочен на 6 дней" loading="lazy" width="660" height="1434"><figcaption>Светлое и тёмное оформление</figcaption></figure>
     </div>
   </section>
 
   <section id="devices" class="section">
     <div class="wrap">
-      <h2 class="section-title">Одно приложение для всех экранов</h2>
-      <p class="section-lead">Купите один раз и пользуйтесь Renew на iPhone, iPad и Mac. Нативное приложение на каждом устройстве с синхронизацией через iCloud.</p>
+      <h2 class="section-title reveal">Одно приложение для всех экранов</h2>
+      <p class="section-lead reveal">Купите один раз и пользуйтесь Renew на iPhone, iPad и Mac. Нативное приложение на каждом устройстве с синхронизацией через iCloud.</p>
 
       <div class="device-row">
-        <figure class="device mac">
+        <figure class="device mac reveal">
           <img src="../img/ru/mac-dark.jpg" alt="Renew на Mac в тёмном оформлении: список и предмет рядом" loading="lazy" width="1600" height="1000">
           <figcaption><strong>Mac</strong>Нативное приложение для Mac с боковой панелью и собственным окном настроек.</figcaption>
         </figure>
-        <figure class="device ipad">
-          <img src="../img/ru/ipad-detail.jpg" alt="Renew на iPad: список и предмет рядом" loading="lazy" width="1100" height="1466">
+        <figure class="device ipad reveal">
+          <img src="../img/ru/ipad-detail.jpg" alt="Renew на iPad: список и предмет рядом" loading="lazy" width="1100" height="1467">
           <figcaption><strong>iPad</strong>Список и выбранный предмет рядом.</figcaption>
         </figure>
       </div>
 
-      <div class="duo">
+      <div class="duo reveal">
         <div class="duo-text">
-          <p class="eyebrow">Новинка</p>
+          <p class="eyebrow">Складной</p>
           <h3>Создано для iPhone Duo</h3>
-          <p>В сложенном виде Renew показывает список на внешнем экране. Разложите — и самый срочный предмет откроется рядом со списком. Сложите снова — и вы вернётесь к списку.</p>
+          <p>В сложенном виде Renew показывает список на внешнем экране. Разложите его — и рядом со списком откроется Обзор. Сложите снова — и вы вернётесь к списку.</p>
         </div>
         <div class="duo-art">
           <figure><img src="../img/ru/duo-outer.jpg" alt="Renew на внешнем экране iPhone Duo" loading="lazy" width="560" height="815"><figcaption>Сложен</figcaption></figure>
-          <figure><img src="../img/ru/duo-inner.jpg" alt="Renew на разложенном iPhone Duo: список и предмет рядом" loading="lazy" width="1200" height="844"><figcaption>Разложен</figcaption></figure>
+          <figure><img src="../img/ru/duo-inner.jpg" alt="Renew на разложенном iPhone Duo: список и Обзор рядом" loading="lazy" width="1200" height="844"><figcaption>Разложен</figcaption></figure>
         </div>
       </div>
     </div>
@@ -261,7 +327,7 @@
   </section>
 
   <section class="section privacy-band">
-    <div class="wrap privacy-inner">
+    <div class="wrap privacy-inner reveal">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/></svg>
       <div>
         <h2>Ваши данные принадлежат вам</h2>
@@ -270,10 +336,18 @@
     </div>
   </section>
 
-  <section id="support" class="section">
-    <div class="wrap support-inner">
-      <h2 class="section-title">Вопросы или идеи?</h2>
-      <p class="section-lead">Прочитайте <a href="support.html">часто задаваемые вопросы</a> или <a href="https://github.com/ehcrea/renew-site/issues">создайте обращение</a>, чтобы сообщить об ошибке или предложить функцию.</p>
+  <section class="final">
+    <div class="wrap final-inner reveal">
+      <img src="../icon.png" alt="" width="96" height="96">
+      <h2>Начните сегодня с одного фильтра.</h2>
+      <p>Одна покупка для iPhone, iPad и Mac. Без подписки, без аккаунта, без рекламы.</p>
+      <div class="cta">
+          <a class="store-btn" href="https://apps.apple.com/app/id6824169435" aria-label="Загрузите в App Store">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.6 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.3-.88-2.28-3.52zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.93.58-2.55 1.31-.56.64-1.05 1.68-.92 2.67.97.08 1.96-.49 2.57-1.22z"/></svg>
+            <span><small>Загрузите в</small>App Store</span>
+          </a>
+      </div>
+      <p class="support-line">Прочитайте <a href="support.html">часто задаваемые вопросы</a> или <a href="https://github.com/ehcrea/renew-site/issues">создайте обращение</a>, чтобы сообщить об ошибке или предложить функцию.</p>
     </div>
   </section>
 </main>
@@ -301,6 +375,66 @@
       try { localStorage.setItem('renew-lang', a.dataset.lang); } catch (e) {}
     });
   });
+
+  (function () {
+    var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var io = 'IntersectionObserver' in window;
+
+    // Fade sections in as they scroll into view.
+    var items = document.querySelectorAll('.reveal');
+    if (calm || !io) {
+      items.forEach(function (el) { el.classList.add('in'); });
+    } else {
+      document.documentElement.classList.add('js-reveal');
+      var seen = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); }
+        });
+      }, { rootMargin: '0px 0px -8% 0px' });
+      items.forEach(function (el) { seen.observe(el); });
+    }
+
+    // The hero ring: life runs out, the item is replaced, the ring fills up again.
+    var card = document.querySelector('.ring-card');
+    if (card && !calm) {
+      var fill = card.querySelector('.ring-fill'), num = card.querySelector('.ring-num b');
+      var FULL = 182, t0 = null;
+      var color = function (f) { return f > 0.3 ? 'var(--ok)' : f > 0.1 ? 'var(--soon)' : 'var(--late)'; };
+      var frame = function (now) {
+        if (t0 === null) t0 = now;
+        var t = ((now - t0) / 1000) % 7, f;
+        if (t < 4.2) { f = 1 - t / 4.2; card.classList.remove('done'); }
+        else if (t < 5.2) { f = 0; card.classList.add('done'); }
+        else { var k = Math.min(1, (t - 5.2) / 0.9); f = 1 - Math.pow(1 - k, 3); }
+        fill.style.strokeDashoffset = (100 - f * 100).toFixed(2);
+        fill.style.stroke = color(f);
+        num.textContent = Math.round(f * FULL);
+        requestAnimationFrame(frame);
+      };
+      requestAnimationFrame(frame);
+    }
+
+    // The preview video plays (muted) while it's on screen.
+    var video = document.getElementById('preview');
+    if (video) {
+      if (io && !calm) {
+        new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { video.play().catch(function () {}); } else { video.pause(); }
+          });
+        }, { threshold: 0.35 }).observe(video);
+      } else {
+        video.controls = true;
+      }
+      var sound = document.querySelector('.sound');
+      sound.addEventListener('click', function () {
+        video.muted = !video.muted;
+        if (!video.muted) video.play().catch(function () {});
+        sound.setAttribute('aria-pressed', String(!video.muted));
+        sound.setAttribute('aria-label', video.muted ? sound.dataset.on : sound.dataset.off);
+      });
+    }
+  })();
 </script>
 </body>
 </html>

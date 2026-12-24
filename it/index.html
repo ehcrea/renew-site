@@ -80,7 +80,7 @@
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-text">
-        <p class="eyebrow">Per iPhone, iPad e Mac</p>
+        <a class="badge" href="#overview"><span class="badge-dot"></span>Novità della 1.4: la Panoramica<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
         <h1>Non dimenticare mai più di cambiare un filtro.</h1>
         <p class="lead">Renew ti ricorda quando è ora di sostituire ciò che si consuma, come filtri dell’acqua, testine dello spazzolino e lamette, e conserva la cronologia di ogni sostituzione.</p>
         <div class="cta">
@@ -92,8 +92,19 @@
         </div>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <img class="art-mac" src="../img/it/mac-detail.jpg" alt="" width="1600" height="1000">
+        <img class="art-mac" src="../img/it/mac-overview.jpg" alt="" width="1600" height="1000">
         <img class="art-phone" src="../img/it/iphone-home.jpg" alt="" width="660" height="1434">
+        <div class="ring-card">
+          <svg class="ring" viewBox="0 0 120 120">
+            <circle class="ring-track" cx="60" cy="60" r="50"/>
+            <circle class="ring-fill" cx="60" cy="60" r="50" pathLength="100"/>
+          </svg>
+          <div class="ring-num"><b>92</b><small>giorni rimasti</small></div>
+          <div class="ring-label">
+            <strong>Filtro dell’acqua del frigorifero</strong>
+            <span class="ring-done"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Sostituito oggi</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -101,74 +112,129 @@
   <section class="steps">
     <div class="wrap">
       <ol class="step-list">
-        <li><span class="num">1</span><h3>Aggiungi ciò che si consuma</h3><p>Scegli tra oltre 60 elementi pronti con intervalli di sostituzione tipici, oppure crea i tuoi.</p></li>
-        <li><span class="num">2</span><h3>Ricevi il promemoria</h3><p>Una notifica arriva nel giorno previsto, all’ora che preferisci.</p></li>
-        <li><span class="num">3</span><h3>Registra con un tocco</h3><p>Segnalo come sostituito e il conto alla rovescia riparte da quel giorno.</p></li>
+        <li class="reveal"><span class="num">1</span><h3>Aggiungi ciò che si consuma</h3><p>Scegli tra oltre 60 elementi pronti con intervalli di sostituzione tipici, oppure crea i tuoi.</p></li>
+        <li class="reveal"><span class="num">2</span><h3>Ricevi il promemoria</h3><p>Una notifica arriva nel giorno previsto, all’ora che preferisci.</p></li>
+        <li class="reveal"><span class="num">3</span><h3>Registra con un tocco</h3><p>Segnalo come sostituito e il conto alla rovescia riparte da quel giorno.</p></li>
       </ol>
+    </div>
+  </section>
+
+  <section id="video" class="section video-section">
+    <div class="wrap video-inner">
+      <div class="video-frame reveal">
+        <video id="preview" src="../media/renew-preview.mp4" poster="../media/renew-preview-poster.jpg" muted loop playsinline preload="none" width="444" height="960"></video>
+        <button class="sound" type="button" data-on="Attiva l’audio" data-off="Disattiva l’audio" aria-label="Attiva l’audio" aria-pressed="false">
+          <svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/></svg>
+          <svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>
+        </button>
+      </div>
+      <div class="video-text reveal">
+        <p class="eyebrow">Guardalo in azione</p>
+        <h2>Renew in 18 secondi</h2>
+        <ul class="ticks">
+          <li>Scorri per registrare una sostituzione</li>
+          <li>Guarda l’anello che si riempie di nuovo</li>
+          <li>Aggiungi la scadenza al calendario</li>
+          <li>Parti da oltre 60 oggetti già pronti</li>
+        </ul>
+        <p class="muted">Registrato nell’app stessa, in modalità demo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="track">
+    <div class="wrap">
+      <h2 class="section-title reveal">Cosa vuoi tenere sotto controllo?</h2>
+      <p class="section-lead reveal">Oltre 60 oggetti già pronti con intervalli tipici, dai filtri dell’acqua alle spazzole tergicristallo. Oppure creane di tuoi.</p>
+    </div>
+    <div class="marquee" aria-label="Cosa vuoi tenere sotto controllo?">
+      <ul class="marquee-row"><li><span class="dot" style="background:#30b0c7"></span>Filtro del purificatore d’aria</li><li><span class="dot" style="background:#007aff"></span>Filtro di ventilazione</li><li><span class="dot" style="background:#00c7be"></span>Filtro dell’umidificatore</li><li><span class="dot" style="background:#5856d6"></span>Filtro dell’aspirapolvere</li><li><span class="dot" style="background:#af52de"></span>Cuscini</li><li><span class="dot" style="background:#30b0c7"></span>Filtro del condizionatore</li><li><span class="dot" style="background:#007aff"></span>Filtro della doccia</li><li><span class="dot" style="background:#30b0c7"></span>Decalcificazione soffione</li><li><span class="dot" style="background:#00c7be"></span>Tenda della doccia</li><li><span class="dot" style="background:#8e8e93"></span>Scopino del WC</li><li><span class="dot" style="background:#5856d6"></span>Asciugamani</li><li><span class="dot" style="background:#007aff"></span>Spazzolino</li><li><span class="dot" style="background:#00c7be"></span>Testina dello spazzolino elettrico</li><li><span class="dot" style="background:#8e8e93"></span>Lamette del rasoio</li><li><span class="dot" style="background:#ff2d55"></span>Spugna da bagno / luffa</li><li><span class="dot" style="background:#a2845e"></span>Spazzola per capelli</li><li><span class="dot" style="background:#007aff"></span>Filtro dell’acqua del frigorifero</li><li><span class="dot" style="background:#30b0c7"></span>Filtro della caraffa</li><li><span class="dot" style="background:#ffcc00"></span>Spugna da cucina</li><li><span class="dot" style="background:#a2845e"></span>Decalcificazione macchina del caffè</li><li><span class="dot" style="background:#ff9500"></span>Filtro della cappa</li><li><span class="dot" style="background:#5856d6"></span>Pulizia filtro lavastoviglie</li><li><span class="dot" style="background:#8e8e93"></span>Spazzole tergicristallo</li><li><span class="dot" style="background:#34c759"></span>Filtro abitacolo</li><li><span class="dot" style="background:#ff9500"></span>Olio motore</li><li><span class="dot" style="background:#8e8e93"></span>Pneumatici</li><li><span class="dot" style="background:#34c759"></span>Batteria auto</li><li><span class="dot" style="background:#ff9500"></span>Cambio olio moto</li><li><span class="dot" style="background:#8e8e93"></span>Lubrificazione catena moto</li><li><span class="dot" style="background:#30b0c7"></span>Filtro aria moto</li><li><span class="dot" style="background:#ff3b30"></span>Controllo pastiglie freno moto</li><li><span class="dot" style="background:#5856d6"></span>Casco</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Filtro del purificatore d’aria</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Filtro di ventilazione</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Filtro dell’umidificatore</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Filtro dell’aspirapolvere</li><li aria-hidden="true"><span class="dot" style="background:#af52de"></span>Cuscini</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Filtro del condizionatore</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Filtro della doccia</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Decalcificazione soffione</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Tenda della doccia</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Scopino del WC</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Asciugamani</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Spazzolino</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Testina dello spazzolino elettrico</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Lamette del rasoio</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>Spugna da bagno / luffa</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Spazzola per capelli</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Filtro dell’acqua del frigorifero</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Filtro della caraffa</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>Spugna da cucina</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Decalcificazione macchina del caffè</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>Filtro della cappa</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Pulizia filtro lavastoviglie</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Spazzole tergicristallo</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Filtro abitacolo</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>Olio motore</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Pneumatici</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Batteria auto</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>Cambio olio moto</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Lubrificazione catena moto</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Filtro aria moto</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Controllo pastiglie freno moto</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Casco</li></ul>
+      <ul class="marquee-row reverse"><li><span class="dot" style="background:#34c759"></span>Lubrificazione catena bici</li><li><span class="dot" style="background:#8e8e93"></span>Catena bici</li><li><span class="dot" style="background:#ff3b30"></span>Pastiglie freno bici</li><li><span class="dot" style="background:#a2845e"></span>Copertoni bici</li><li><span class="dot" style="background:#007aff"></span>Lenti a contatto</li><li><span class="dot" style="background:#34c759"></span>Scarpe da corsa</li><li><span class="dot" style="background:#ff3b30"></span>Controllo estintore</li><li><span class="dot" style="background:#ff3b30"></span>Batteria del rilevatore di fumo</li><li><span class="dot" style="background:#8e8e93"></span>Rilevatore di fumo</li><li><span class="dot" style="background:#ff9500"></span>Rilevatore di monossido di carbonio</li><li><span class="dot" style="background:#ff3b30"></span>Controllo kit di pronto soccorso</li><li><span class="dot" style="background:#ffcc00"></span>Batterie della torcia</li><li><span class="dot" style="background:#007aff"></span>Pulizia filtro piscina</li><li><span class="dot" style="background:#34c759"></span>Affilatura lama tosaerba</li><li><span class="dot" style="background:#30b0c7"></span>Controllo irrigatori</li><li><span class="dot" style="background:#007aff"></span>Annaffiare le piante d’appartamento</li><li><span class="dot" style="background:#34c759"></span>Concimare le piante</li><li><span class="dot" style="background:#ff2d55"></span>Ruotare le piante d’appartamento</li><li><span class="dot" style="background:#ff3b30"></span>Controllo parassiti</li><li><span class="dot" style="background:#00c7be"></span>Potare le erbe aromatiche</li><li><span class="dot" style="background:#a2845e"></span>Rinvasare le piante</li><li><span class="dot" style="background:#ffcc00"></span>Lampada per piante</li><li><span class="dot" style="background:#af52de"></span>Inchiostro stampante</li><li><span class="dot" style="background:#8e8e93"></span>Pulizia tastiera e mouse</li><li><span class="dot" style="background:#5856d6"></span>Gommini degli auricolari</li><li><span class="dot" style="background:#007aff"></span>Controllo backup del computer</li><li><span class="dot" style="background:#30b0c7"></span>Filtro della fontanella per animali</li><li><span class="dot" style="background:#a2845e"></span>Lettiera (cambio completo)</li><li><span class="dot" style="background:#007aff"></span>Filtro acquario</li><li><span class="dot" style="background:#ff2d55"></span>Ciuccio</li><li><span class="dot" style="background:#00c7be"></span>Tettarelle del biberon</li><li><span class="dot" style="background:#8e8e93"></span>Seggiolino auto</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Lubrificazione catena bici</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Catena bici</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Pastiglie freno bici</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Copertoni bici</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Lenti a contatto</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Scarpe da corsa</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Controllo estintore</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Batteria del rilevatore di fumo</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Rilevatore di fumo</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>Rilevatore di monossido di carbonio</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Controllo kit di pronto soccorso</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>Batterie della torcia</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Pulizia filtro piscina</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Affilatura lama tosaerba</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Controllo irrigatori</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Annaffiare le piante d’appartamento</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Concimare le piante</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>Ruotare le piante d’appartamento</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Controllo parassiti</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Potare le erbe aromatiche</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Rinvasare le piante</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>Lampada per piante</li><li aria-hidden="true"><span class="dot" style="background:#af52de"></span>Inchiostro stampante</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Pulizia tastiera e mouse</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Gommini degli auricolari</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Controllo backup del computer</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Filtro della fontanella per animali</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Lettiera (cambio completo)</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Filtro acquario</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>Ciuccio</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Tettarelle del biberon</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Seggiolino auto</li></ul>
+    </div>
+  </section>
+
+  <section id="overview" class="section spotlight">
+    <div class="wrap">
+      <div class="spot reveal">
+        <div class="spot-text">
+          <p class="eyebrow">Novità della 1.4</p>
+          <h2>Tutto a colpo d’occhio</h2>
+          <p>Su iPad, Mac e iPhone Duo, la Panoramica mostra cosa scade dopo, cosa arriva e quanto spesso sostituisci in tempo. Tocca In ritardo, A breve o Tutto ok per vedere solo quegli oggetti.</p>
+        </div>
+        <img class="spot-ipad" src="../img/it/ipad-overview.jpg" alt="La Panoramica di Renew su iPad: il prossimo oggetto, statistiche e una linea del tempo" loading="lazy" width="1100" height="1467">
+      </div>
+      <div class="spot flip reveal">
+        <div class="spot-text">
+          <p class="eyebrow">Novità della 1.4</p>
+          <h2>Quanto è durato davvero?</h2>
+          <p>Ogni oggetto ha un grafico di quanto è durata ogni sostituzione, accanto all’intervallo previsto. Così sai se quel filtro va davvero cambiato ogni sei mesi.</p>
+        </div>
+        <img class="spot-mac" src="../img/it/mac-detail.jpg" alt="Renew su Mac con un oggetto, il suo grafico di durata e la cronologia" loading="lazy" width="1600" height="1000">
+      </div>
     </div>
   </section>
 
   <section id="features" class="section">
     <div class="wrap">
-      <h2 class="section-title">Un’app piccola, una grande tranquillità</h2>
-      <p class="section-lead">Tutto ciò che serve per tenere d’occhio filtri, testine e lamette, e niente di superfluo.</p>
+      <h2 class="section-title reveal">Un’app piccola, una grande tranquillità</h2>
+      <p class="section-lead reveal">Tutto ciò che serve per tenere d’occhio filtri, testine e lamette, e niente di superfluo.</p>
       <div class="feature-grid">
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
           <h3>Registra con un tocco</h3>
           <p>Tocca o scorri per segnare qualcosa come sostituito oggi, oppure scegli un’altra data. Il conto alla rovescia riparte dal giorno in cui l’hai davvero sostituito.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
           <h3>Promemoria su misura</h3>
           <p>Scegli l’orario del promemoria, ricevi se vuoi un preavviso qualche giorno prima e segna gli elementi come sostituiti o rimandali direttamente dalla notifica.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 9 9"/></svg>
           <h3>Tutto a colpo d’occhio</h3>
           <p>Un anello per ogni elemento mostra la durata residua. Gli elementi in ritardo o in scadenza compaiono in alto.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
           <h3>Cronologia e statistiche</h3>
           <p>Vedi ogni sostituzione passata, quanto è durata e la durata media.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
           <h3>Sincronizzato con iCloud</h3>
           <p>I tuoi elementi restano sincronizzati tramite il tuo account iCloud privato. Preferisci tenere tutto su un solo dispositivo? Disattiva la sincronizzazione.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
           <h3>Privacy prima di tutto</h3>
           <p>Nessun account, nessuna pubblicità, nessun tracciamento. I tuoi dati restano sui tuoi dispositivi e nel tuo iCloud.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="8" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
           <h3>Widget</h3>
           <p>Scopri cosa va sostituito per primo nella schermata Home, nella schermata di blocco o sulla scrivania del Mac. Tocca un elemento per aprirlo in Renew. Hai sostituito qualcosa? Tocca la spunta per registrarlo senza aprire l’app.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18"/><path d="M6 12h12"/><path d="M10 19h4"/></svg>
           <h3>Categorie</h3>
           <p>Organizza gli elementi in Casa, Cucina, Bagno, Auto, Animali e altro, poi filtra la lista con un tocco.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 10h18"/><path d="M8 2v4"/><path d="M16 2v4"/><path d="M12 13v5"/><path d="M9.5 15.5h5"/></svg>
           <h3>Calendario e link d’acquisto</h3>
           <p>Aggiungi una scadenza al calendario e salva un link al negozio dove compri ogni ricambio.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg>
           <h3>Siri e Comandi Rapidi</h3>
           <p>Registra una sostituzione con la voce o chiedi «Qual è la prossima scadenza in Renew». Tutte le azioni sono pronte anche per i tuoi comandi rapidi.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
           <h3>Spotlight</h3>
           <p>Cerca un oggetto dalla schermata Home e aprilo direttamente in Renew.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg>
           <h3>Nella tua lingua</h3>
           <p>Renew parla 13 lingue, tra cui arabo e russo.</p>
@@ -179,38 +245,38 @@
 
   <section class="showcase">
     <div class="wrap showcase-grid">
-      <figure><img src="../img/it/iphone-widget.jpg" alt="Il widget Prossima scadenza di Renew nella schermata Home dell’iPhone, con un filtro dell’acqua del frigorifero, una spugna da cucina e le lame del rasoio" loading="lazy" width="660" height="1434"><figcaption>Il widget Prossima scadenza nella schermata Home</figcaption></figure>
-      <figure><img src="../img/it/iphone-detail.jpg" alt="Renew mostra una testina dello spazzolino elettrico con 92 giorni rimanenti" loading="lazy" width="660" height="1434"><figcaption>Ogni elemento ha il suo conto alla rovescia</figcaption></figure>
-      <figure><img src="../img/it/iphone-add.jpg" alt="L’elenco di elementi pronti di Renew, come il filtro del purificatore e il filtro della doccia" loading="lazy" width="660" height="1434"><figcaption>Oltre 60 elementi pronti per iniziare</figcaption></figure>
-      <figure><img src="../img/it/iphone-dark.jpg" alt="Renew in modalità scura con un filtro dell’acqua del frigorifero in ritardo di 6 giorni" loading="lazy" width="660" height="1434"><figcaption>Aspetto chiaro e scuro</figcaption></figure>
+      <figure class="reveal"><img src="../img/it/iphone-widget.jpg" alt="Il widget Prossima scadenza di Renew nella schermata Home dell’iPhone, con un filtro dell’acqua del frigorifero, una spugna da cucina e le lame del rasoio" loading="lazy" width="660" height="1434"><figcaption>Il widget Prossima scadenza nella schermata Home</figcaption></figure>
+      <figure class="reveal"><img src="../img/it/iphone-detail.jpg" alt="Renew mostra una testina dello spazzolino elettrico con 92 giorni rimanenti" loading="lazy" width="660" height="1434"><figcaption>Ogni elemento ha il suo conto alla rovescia</figcaption></figure>
+      <figure class="reveal"><img src="../img/it/iphone-add.jpg" alt="L’elenco di elementi pronti di Renew, come il filtro del purificatore e il filtro della doccia" loading="lazy" width="660" height="1434"><figcaption>Oltre 60 elementi pronti per iniziare</figcaption></figure>
+      <figure class="reveal"><img src="../img/it/iphone-dark.jpg" alt="Renew in modalità scura con un filtro dell’acqua del frigorifero in ritardo di 6 giorni" loading="lazy" width="660" height="1434"><figcaption>Aspetto chiaro e scuro</figcaption></figure>
     </div>
   </section>
 
   <section id="devices" class="section">
     <div class="wrap">
-      <h2 class="section-title">Un’app per ogni schermo</h2>
-      <p class="section-lead">Acquista una volta e usa Renew su iPhone, iPad e Mac. Un’app nativa su ciascuno, sincronizzata con iCloud.</p>
+      <h2 class="section-title reveal">Un’app per ogni schermo</h2>
+      <p class="section-lead reveal">Acquista una volta e usa Renew su iPhone, iPad e Mac. Un’app nativa su ciascuno, sincronizzata con iCloud.</p>
 
       <div class="device-row">
-        <figure class="device mac">
+        <figure class="device mac reveal">
           <img src="../img/it/mac-dark.jpg" alt="Renew su Mac in modalità scura con l’elenco e un elemento affiancati" loading="lazy" width="1600" height="1000">
           <figcaption><strong>Mac</strong>Una vera app per Mac con barra laterale e una propria finestra delle impostazioni.</figcaption>
         </figure>
-        <figure class="device ipad">
-          <img src="../img/it/ipad-detail.jpg" alt="Renew su iPad con l’elenco e un elemento affiancati" loading="lazy" width="1100" height="1466">
+        <figure class="device ipad reveal">
+          <img src="../img/it/ipad-detail.jpg" alt="Renew su iPad con l’elenco e un elemento affiancati" loading="lazy" width="1100" height="1467">
           <figcaption><strong>iPad</strong>Il tuo elenco e l’elemento selezionato, affiancati.</figcaption>
         </figure>
       </div>
 
-      <div class="duo">
+      <div class="duo reveal">
         <div class="duo-text">
-          <p class="eyebrow">Novità</p>
+          <p class="eyebrow">Pieghevole</p>
           <h3>Pensata per iPhone Duo</h3>
-          <p>Da chiuso, Renew mostra il tuo elenco sullo schermo esterno. Aprilo e l’elemento più urgente si apre proprio accanto all’elenco. Richiudilo e torni al tuo elenco.</p>
+          <p>Chiuso, Renew mostra la tua lista sullo schermo esterno. Aprilo e la Panoramica si apre accanto alla lista. Richiudilo e torni alla tua lista.</p>
         </div>
         <div class="duo-art">
           <figure><img src="../img/it/duo-outer.jpg" alt="Renew sullo schermo esterno di iPhone Duo" loading="lazy" width="560" height="815"><figcaption>Chiuso</figcaption></figure>
-          <figure><img src="../img/it/duo-inner.jpg" alt="Renew su iPhone Duo aperto con l’elenco e un elemento affiancati" loading="lazy" width="1200" height="844"><figcaption>Aperto</figcaption></figure>
+          <figure><img src="../img/it/duo-inner.jpg" alt="Renew su iPhone Duo aperto con la lista e la Panoramica affiancate" loading="lazy" width="1200" height="844"><figcaption>Aperto</figcaption></figure>
         </div>
       </div>
     </div>
@@ -261,7 +327,7 @@
   </section>
 
   <section class="section privacy-band">
-    <div class="wrap privacy-inner">
+    <div class="wrap privacy-inner reveal">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/></svg>
       <div>
         <h2>I tuoi dati sono tuoi</h2>
@@ -270,10 +336,18 @@
     </div>
   </section>
 
-  <section id="support" class="section">
-    <div class="wrap support-inner">
-      <h2 class="section-title">Domande o idee?</h2>
-      <p class="section-lead">Leggi le <a href="support.html">domande frequenti</a> oppure <a href="https://github.com/ehcrea/renew-site/issues">apri una segnalazione</a> (in inglese) per segnalare un problema o proporre una funzione.</p>
+  <section class="final">
+    <div class="wrap final-inner reveal">
+      <img src="../icon.png" alt="" width="96" height="96">
+      <h2>Inizia oggi con un filtro.</h2>
+      <p>Un solo acquisto per iPhone, iPad e Mac. Niente abbonamento, niente account, niente pubblicità.</p>
+      <div class="cta">
+          <a class="store-btn" href="https://apps.apple.com/app/id6824169435" aria-label="Scarica su App Store">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.6 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.3-.88-2.28-3.52zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.93.58-2.55 1.31-.56.64-1.05 1.68-.92 2.67.97.08 1.96-.49 2.57-1.22z"/></svg>
+            <span><small>Scarica su</small>App Store</span>
+          </a>
+      </div>
+      <p class="support-line">Leggi le <a href="support.html">domande frequenti</a> oppure <a href="https://github.com/ehcrea/renew-site/issues">apri una segnalazione</a> (in inglese) per segnalare un problema o proporre una funzione.</p>
     </div>
   </section>
 </main>
@@ -301,6 +375,66 @@
       try { localStorage.setItem('renew-lang', a.dataset.lang); } catch (e) {}
     });
   });
+
+  (function () {
+    var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var io = 'IntersectionObserver' in window;
+
+    // Fade sections in as they scroll into view.
+    var items = document.querySelectorAll('.reveal');
+    if (calm || !io) {
+      items.forEach(function (el) { el.classList.add('in'); });
+    } else {
+      document.documentElement.classList.add('js-reveal');
+      var seen = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); }
+        });
+      }, { rootMargin: '0px 0px -8% 0px' });
+      items.forEach(function (el) { seen.observe(el); });
+    }
+
+    // The hero ring: life runs out, the item is replaced, the ring fills up again.
+    var card = document.querySelector('.ring-card');
+    if (card && !calm) {
+      var fill = card.querySelector('.ring-fill'), num = card.querySelector('.ring-num b');
+      var FULL = 182, t0 = null;
+      var color = function (f) { return f > 0.3 ? 'var(--ok)' : f > 0.1 ? 'var(--soon)' : 'var(--late)'; };
+      var frame = function (now) {
+        if (t0 === null) t0 = now;
+        var t = ((now - t0) / 1000) % 7, f;
+        if (t < 4.2) { f = 1 - t / 4.2; card.classList.remove('done'); }
+        else if (t < 5.2) { f = 0; card.classList.add('done'); }
+        else { var k = Math.min(1, (t - 5.2) / 0.9); f = 1 - Math.pow(1 - k, 3); }
+        fill.style.strokeDashoffset = (100 - f * 100).toFixed(2);
+        fill.style.stroke = color(f);
+        num.textContent = Math.round(f * FULL);
+        requestAnimationFrame(frame);
+      };
+      requestAnimationFrame(frame);
+    }
+
+    // The preview video plays (muted) while it's on screen.
+    var video = document.getElementById('preview');
+    if (video) {
+      if (io && !calm) {
+        new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { video.play().catch(function () {}); } else { video.pause(); }
+          });
+        }, { threshold: 0.35 }).observe(video);
+      } else {
+        video.controls = true;
+      }
+      var sound = document.querySelector('.sound');
+      sound.addEventListener('click', function () {
+        video.muted = !video.muted;
+        if (!video.muted) video.play().catch(function () {});
+        sound.setAttribute('aria-pressed', String(!video.muted));
+        sound.setAttribute('aria-label', video.muted ? sound.dataset.on : sound.dataset.off);
+      });
+    }
+  })();
 </script>
 </body>
 </html>

@@ -80,7 +80,7 @@
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-text">
-        <p class="eyebrow">Für iPhone, iPad und Mac</p>
+        <a class="badge" href="#overview"><span class="badge-dot"></span>Neu in 1.4: die Übersicht<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
         <h1>Nie wieder vergessen, einen Filter zu wechseln.</h1>
         <p class="lead">Renew erinnert dich, wenn es Zeit ist, Verschleißteile wie Wasserfilter, Aufsteckbürsten und Rasierklingen zu ersetzen, und speichert den Verlauf jedes Wechsels.</p>
         <div class="cta">
@@ -92,8 +92,19 @@
         </div>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <img class="art-mac" src="../img/de/mac-detail.jpg" alt="" width="1600" height="1000">
+        <img class="art-mac" src="../img/de/mac-overview.jpg" alt="" width="1600" height="1000">
         <img class="art-phone" src="../img/de/iphone-home.jpg" alt="" width="660" height="1434">
+        <div class="ring-card">
+          <svg class="ring" viewBox="0 0 120 120">
+            <circle class="ring-track" cx="60" cy="60" r="50"/>
+            <circle class="ring-fill" cx="60" cy="60" r="50" pathLength="100"/>
+          </svg>
+          <div class="ring-num"><b>92</b><small>Tage übrig</small></div>
+          <div class="ring-label">
+            <strong>Kühlschrank-Wasserfilter</strong>
+            <span class="ring-done"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Heute ersetzt</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -101,74 +112,129 @@
   <section class="steps">
     <div class="wrap">
       <ol class="step-list">
-        <li><span class="num">1</span><h3>Verschleißteile hinzufügen</h3><p>Wähle aus über 60 fertigen Einträgen mit üblichen Wechselintervallen oder erstelle eigene.</p></li>
-        <li><span class="num">2</span><h3>Erinnert werden</h3><p>Am Fälligkeitstag kommt eine Mitteilung, zur Uhrzeit deiner Wahl.</p></li>
-        <li><span class="num">3</span><h3>Mit einem Tipp erfassen</h3><p>Markiere den Wechsel und der Countdown beginnt ab diesem Tag neu.</p></li>
+        <li class="reveal"><span class="num">1</span><h3>Verschleißteile hinzufügen</h3><p>Wähle aus über 60 fertigen Einträgen mit üblichen Wechselintervallen oder erstelle eigene.</p></li>
+        <li class="reveal"><span class="num">2</span><h3>Erinnert werden</h3><p>Am Fälligkeitstag kommt eine Mitteilung, zur Uhrzeit deiner Wahl.</p></li>
+        <li class="reveal"><span class="num">3</span><h3>Mit einem Tipp erfassen</h3><p>Markiere den Wechsel und der Countdown beginnt ab diesem Tag neu.</p></li>
       </ol>
+    </div>
+  </section>
+
+  <section id="video" class="section video-section">
+    <div class="wrap video-inner">
+      <div class="video-frame reveal">
+        <video id="preview" src="../media/renew-preview.mp4" poster="../media/renew-preview-poster.jpg" muted loop playsinline preload="none" width="444" height="960"></video>
+        <button class="sound" type="button" data-on="Ton einschalten" data-off="Ton ausschalten" aria-label="Ton einschalten" aria-pressed="false">
+          <svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/></svg>
+          <svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>
+        </button>
+      </div>
+      <div class="video-text reveal">
+        <p class="eyebrow">So funktioniert's</p>
+        <h2>Renew in 18 Sekunden</h2>
+        <ul class="ticks">
+          <li>Austausch mit einem Wischen erfassen</li>
+          <li>Der Ring füllt sich wieder</li>
+          <li>Fälligkeit in den Kalender eintragen</li>
+          <li>Mit über 60 fertigen Artikeln starten</li>
+        </ul>
+        <p class="muted">Direkt in der App aufgenommen, im Demomodus.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="track">
+    <div class="wrap">
+      <h2 class="section-title reveal">Was behältst du im Blick?</h2>
+      <p class="section-lead reveal">Über 60 fertige Artikel mit üblichen Intervallen, vom Wasserfilter bis zum Scheibenwischer. Oder leg eigene an.</p>
+    </div>
+    <div class="marquee" aria-label="Was behältst du im Blick?">
+      <ul class="marquee-row"><li><span class="dot" style="background:#30b0c7"></span>Luftreinigerfilter</li><li><span class="dot" style="background:#007aff"></span>Lüftungsfilter</li><li><span class="dot" style="background:#00c7be"></span>Luftbefeuchterfilter</li><li><span class="dot" style="background:#5856d6"></span>Staubsaugerfilter</li><li><span class="dot" style="background:#af52de"></span>Kopfkissen</li><li><span class="dot" style="background:#30b0c7"></span>Klimaanlagenfilter</li><li><span class="dot" style="background:#007aff"></span>Duschfilter</li><li><span class="dot" style="background:#30b0c7"></span>Duschkopf entkalken</li><li><span class="dot" style="background:#00c7be"></span>Duschvorhang</li><li><span class="dot" style="background:#8e8e93"></span>Toilettenbürste</li><li><span class="dot" style="background:#5856d6"></span>Badetücher</li><li><span class="dot" style="background:#007aff"></span>Zahnbürste</li><li><span class="dot" style="background:#00c7be"></span>Aufsteckbürste</li><li><span class="dot" style="background:#8e8e93"></span>Rasierklingen</li><li><span class="dot" style="background:#ff2d55"></span>Luffa / Badeschwamm</li><li><span class="dot" style="background:#a2845e"></span>Haarbürste</li><li><span class="dot" style="background:#007aff"></span>Kühlschrank-Wasserfilter</li><li><span class="dot" style="background:#30b0c7"></span>Wasserfilter-Kartusche</li><li><span class="dot" style="background:#ffcc00"></span>Küchenschwamm</li><li><span class="dot" style="background:#a2845e"></span>Kaffeemaschine entkalken</li><li><span class="dot" style="background:#ff9500"></span>Dunstabzugsfilter</li><li><span class="dot" style="background:#5856d6"></span>Geschirrspülerfilter reinigen</li><li><span class="dot" style="background:#8e8e93"></span>Scheibenwischer</li><li><span class="dot" style="background:#34c759"></span>Innenraumfilter</li><li><span class="dot" style="background:#ff9500"></span>Motoröl</li><li><span class="dot" style="background:#8e8e93"></span>Reifen</li><li><span class="dot" style="background:#34c759"></span>Autobatterie</li><li><span class="dot" style="background:#ff9500"></span>Motorrad-Ölwechsel</li><li><span class="dot" style="background:#8e8e93"></span>Motorradkette schmieren</li><li><span class="dot" style="background:#30b0c7"></span>Motorrad-Luftfilter</li><li><span class="dot" style="background:#ff3b30"></span>Motorrad-Bremsbeläge prüfen</li><li><span class="dot" style="background:#5856d6"></span>Helm</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Luftreinigerfilter</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Lüftungsfilter</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Luftbefeuchterfilter</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Staubsaugerfilter</li><li aria-hidden="true"><span class="dot" style="background:#af52de"></span>Kopfkissen</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Klimaanlagenfilter</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Duschfilter</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Duschkopf entkalken</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Duschvorhang</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Toilettenbürste</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Badetücher</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Zahnbürste</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Aufsteckbürste</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Rasierklingen</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>Luffa / Badeschwamm</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Haarbürste</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Kühlschrank-Wasserfilter</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Wasserfilter-Kartusche</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>Küchenschwamm</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Kaffeemaschine entkalken</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>Dunstabzugsfilter</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Geschirrspülerfilter reinigen</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Scheibenwischer</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Innenraumfilter</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>Motoröl</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Reifen</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Autobatterie</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>Motorrad-Ölwechsel</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Motorradkette schmieren</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Motorrad-Luftfilter</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Motorrad-Bremsbeläge prüfen</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Helm</li></ul>
+      <ul class="marquee-row reverse"><li><span class="dot" style="background:#34c759"></span>Fahrradkette schmieren</li><li><span class="dot" style="background:#8e8e93"></span>Fahrradkette</li><li><span class="dot" style="background:#ff3b30"></span>Fahrrad-Bremsbeläge</li><li><span class="dot" style="background:#a2845e"></span>Fahrradreifen</li><li><span class="dot" style="background:#007aff"></span>Kontaktlinsen</li><li><span class="dot" style="background:#34c759"></span>Laufschuhe</li><li><span class="dot" style="background:#ff3b30"></span>Feuerlöscher prüfen</li><li><span class="dot" style="background:#ff3b30"></span>Rauchmelder-Batterie</li><li><span class="dot" style="background:#8e8e93"></span>Rauchmelder</li><li><span class="dot" style="background:#ff9500"></span>CO-Melder</li><li><span class="dot" style="background:#ff3b30"></span>Erste-Hilfe-Set prüfen</li><li><span class="dot" style="background:#ffcc00"></span>Taschenlampen-Batterien</li><li><span class="dot" style="background:#007aff"></span>Poolfilter reinigen</li><li><span class="dot" style="background:#34c759"></span>Mähermesser schärfen</li><li><span class="dot" style="background:#30b0c7"></span>Rasensprenger prüfen</li><li><span class="dot" style="background:#007aff"></span>Zimmerpflanzen gießen</li><li><span class="dot" style="background:#34c759"></span>Pflanzen düngen</li><li><span class="dot" style="background:#ff2d55"></span>Zimmerpflanzen drehen</li><li><span class="dot" style="background:#ff3b30"></span>Auf Schädlinge prüfen</li><li><span class="dot" style="background:#00c7be"></span>Kräuter schneiden</li><li><span class="dot" style="background:#a2845e"></span>Pflanzen umtopfen</li><li><span class="dot" style="background:#ffcc00"></span>Pflanzenlampe</li><li><span class="dot" style="background:#af52de"></span>Druckertinte</li><li><span class="dot" style="background:#8e8e93"></span>Tastatur und Maus reinigen</li><li><span class="dot" style="background:#5856d6"></span>Ohrstöpsel-Aufsätze</li><li><span class="dot" style="background:#007aff"></span>Computer-Backup prüfen</li><li><span class="dot" style="background:#30b0c7"></span>Trinkbrunnenfilter</li><li><span class="dot" style="background:#a2845e"></span>Katzenstreu (komplett wechseln)</li><li><span class="dot" style="background:#007aff"></span>Aquariumfilter</li><li><span class="dot" style="background:#ff2d55"></span>Schnuller</li><li><span class="dot" style="background:#00c7be"></span>Flaschensauger</li><li><span class="dot" style="background:#8e8e93"></span>Kindersitz</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Fahrradkette schmieren</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Fahrradkette</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Fahrrad-Bremsbeläge</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Fahrradreifen</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Kontaktlinsen</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Laufschuhe</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Feuerlöscher prüfen</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Rauchmelder-Batterie</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Rauchmelder</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>CO-Melder</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Erste-Hilfe-Set prüfen</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>Taschenlampen-Batterien</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Poolfilter reinigen</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Mähermesser schärfen</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Rasensprenger prüfen</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Zimmerpflanzen gießen</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Pflanzen düngen</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>Zimmerpflanzen drehen</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Auf Schädlinge prüfen</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Kräuter schneiden</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Pflanzen umtopfen</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>Pflanzenlampe</li><li aria-hidden="true"><span class="dot" style="background:#af52de"></span>Druckertinte</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Tastatur und Maus reinigen</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Ohrstöpsel-Aufsätze</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Computer-Backup prüfen</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Trinkbrunnenfilter</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Katzenstreu (komplett wechseln)</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Aquariumfilter</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>Schnuller</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Flaschensauger</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Kindersitz</li></ul>
+    </div>
+  </section>
+
+  <section id="overview" class="section spotlight">
+    <div class="wrap">
+      <div class="spot reveal">
+        <div class="spot-text">
+          <p class="eyebrow">Neu in 1.4</p>
+          <h2>Alles auf einen Blick</h2>
+          <p>Auf iPad, Mac und iPhone Duo zeigt die Übersicht, was als Nächstes fällig ist, was bald ansteht und wie oft du pünktlich tauschst. Tippe auf Überfällig, Bald fällig oder Alles gut, um nur diese Artikel zu sehen.</p>
+        </div>
+        <img class="spot-ipad" src="../img/de/ipad-overview.jpg" alt="Die Übersicht von Renew auf dem iPad: der nächste fällige Artikel, Statistiken und eine Zeitleiste" loading="lazy" width="1100" height="1467">
+      </div>
+      <div class="spot flip reveal">
+        <div class="spot-text">
+          <p class="eyebrow">Neu in 1.4</p>
+          <h2>Wie lange hat es wirklich gehalten?</h2>
+          <p>Jeder Artikel hat ein Diagramm, wie lange jeder Austausch gehalten hat, neben dem geplanten Intervall. So weißt du, ob der Filter wirklich alle sechs Monate fällig ist.</p>
+        </div>
+        <img class="spot-mac" src="../img/de/mac-detail.jpg" alt="Renew auf dem Mac mit einem Artikel, seinem Lebensdauer-Diagramm und Verlauf" loading="lazy" width="1600" height="1000">
+      </div>
     </div>
   </section>
 
   <section id="features" class="section">
     <div class="wrap">
-      <h2 class="section-title">Kleine App, echte Entlastung</h2>
-      <p class="section-lead">Alles, was du brauchst, um Filter, Bürstenköpfe und Klingen im Blick zu behalten, und nichts darüber hinaus.</p>
+      <h2 class="section-title reveal">Kleine App, echte Entlastung</h2>
+      <p class="section-lead reveal">Alles, was du brauchst, um Filter, Bürstenköpfe und Klingen im Blick zu behalten, und nichts darüber hinaus.</p>
       <div class="feature-grid">
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
           <h3>Mit einem Tipp erfasst</h3>
           <p>Tippe oder wische, um etwas als heute ersetzt zu markieren, oder wähle ein anderes Datum. Der Countdown beginnt ab dem Tag, an dem du wirklich gewechselt hast.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
           <h3>Erinnerungen, die passen</h3>
           <p>Wähle die Uhrzeit der Erinnerung, erhalte auf Wunsch schon Tage vorher eine Vorwarnung und markiere Einträge direkt in der Mitteilung als ersetzt oder verschiebe sie.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 9 9"/></svg>
           <h3>Alles auf einen Blick</h3>
           <p>Ein Ring pro Eintrag zeigt die verbleibende Lebensdauer. Überfällige und bald fällige Einträge stehen ganz oben.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
           <h3>Verlauf und Statistik</h3>
           <p>Sieh jeden bisherigen Wechsel, wie lange er gehalten hat und die durchschnittliche Lebensdauer.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
           <h3>Synchronisiert mit iCloud</h3>
           <p>Deine Einträge bleiben über deinen privaten iCloud-Account synchron. Lieber nur auf einem Gerät? Schalte die Synchronisierung aus.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
           <h3>Datenschutz von Anfang an</h3>
           <p>Kein Account, keine Werbung, kein Tracking. Deine Daten bleiben auf deinen Geräten und in deiner eigenen iCloud.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="8" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
           <h3>Widgets</h3>
           <p>Sieh auf dem Home-Bildschirm, dem Sperrbildschirm oder dem Mac-Schreibtisch, was als Nächstes fällig ist. Tippe auf einen Eintrag, um ihn in Renew zu öffnen. Etwas ersetzt? Tippe auf das Häkchen, um es zu erfassen, ohne die App zu öffnen.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18"/><path d="M6 12h12"/><path d="M10 19h4"/></svg>
           <h3>Kategorien</h3>
           <p>Ordne Einträge nach Zuhause, Küche, Badezimmer, Auto, Haustiere und mehr und filtere deine Liste mit einem Tipp.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 10h18"/><path d="M8 2v4"/><path d="M16 2v4"/><path d="M12 13v5"/><path d="M9.5 15.5h5"/></svg>
           <h3>Kalender und Kauflinks</h3>
           <p>Trage einen Fälligkeitstag in deinen Kalender ein und speichere einen Link, wo du den Ersatz kaufst.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg>
           <h3>Siri und Kurzbefehle</h3>
           <p>Erfasse einen Austausch per Sprache oder frag „Was ist in Renew als Nächstes fällig“. Alle Aktionen stehen auch für deine eigenen Kurzbefehle bereit.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
           <h3>Spotlight</h3>
           <p>Suche auf dem Home-Bildschirm nach einem Artikel und öffne ihn direkt in Renew.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg>
           <h3>In deiner Sprache</h3>
           <p>Renew spricht 13 Sprachen, darunter Arabisch und Russisch.</p>
@@ -179,38 +245,38 @@
 
   <section class="showcase">
     <div class="wrap showcase-grid">
-      <figure><img src="../img/de/iphone-widget.jpg" alt="Das Renew-Widget „Als Nächstes fällig“ auf dem iPhone-Home-Bildschirm mit Kühlschrank-Wasserfilter, Küchenschwamm und Rasierklingen" loading="lazy" width="660" height="1434"><figcaption>Das Widget „Als Nächstes fällig“ auf dem Home-Bildschirm</figcaption></figure>
-      <figure><img src="../img/de/iphone-detail.jpg" alt="Renew zeigt eine Aufsteckbürste mit 92 verbleibenden Tagen" loading="lazy" width="660" height="1434"><figcaption>Jeder Eintrag hat seinen eigenen Countdown</figcaption></figure>
-      <figure><img src="../img/de/iphone-add.jpg" alt="Renews Liste fertiger Einträge, etwa Luftreinigerfilter und Duschfilter" loading="lazy" width="660" height="1434"><figcaption>Über 60 fertige Einträge zum Start</figcaption></figure>
-      <figure><img src="../img/de/iphone-dark.jpg" alt="Renew im dunklen Modus mit einem Kühlschrank-Wasserfilter, der seit 6 Tagen überfällig ist" loading="lazy" width="660" height="1434"><figcaption>Helles und dunkles Erscheinungsbild</figcaption></figure>
+      <figure class="reveal"><img src="../img/de/iphone-widget.jpg" alt="Das Renew-Widget „Als Nächstes fällig“ auf dem iPhone-Home-Bildschirm mit Kühlschrank-Wasserfilter, Küchenschwamm und Rasierklingen" loading="lazy" width="660" height="1434"><figcaption>Das Widget „Als Nächstes fällig“ auf dem Home-Bildschirm</figcaption></figure>
+      <figure class="reveal"><img src="../img/de/iphone-detail.jpg" alt="Renew zeigt eine Aufsteckbürste mit 92 verbleibenden Tagen" loading="lazy" width="660" height="1434"><figcaption>Jeder Eintrag hat seinen eigenen Countdown</figcaption></figure>
+      <figure class="reveal"><img src="../img/de/iphone-add.jpg" alt="Renews Liste fertiger Einträge, etwa Luftreinigerfilter und Duschfilter" loading="lazy" width="660" height="1434"><figcaption>Über 60 fertige Einträge zum Start</figcaption></figure>
+      <figure class="reveal"><img src="../img/de/iphone-dark.jpg" alt="Renew im dunklen Modus mit einem Kühlschrank-Wasserfilter, der seit 6 Tagen überfällig ist" loading="lazy" width="660" height="1434"><figcaption>Helles und dunkles Erscheinungsbild</figcaption></figure>
     </div>
   </section>
 
   <section id="devices" class="section">
     <div class="wrap">
-      <h2 class="section-title">Eine App für jeden Bildschirm</h2>
-      <p class="section-lead">Einmal kaufen und Renew auf iPhone, iPad und Mac nutzen. Auf jedem Gerät eine native App, synchron gehalten über iCloud.</p>
+      <h2 class="section-title reveal">Eine App für jeden Bildschirm</h2>
+      <p class="section-lead reveal">Einmal kaufen und Renew auf iPhone, iPad und Mac nutzen. Auf jedem Gerät eine native App, synchron gehalten über iCloud.</p>
 
       <div class="device-row">
-        <figure class="device mac">
+        <figure class="device mac reveal">
           <img src="../img/de/mac-dark.jpg" alt="Renew auf dem Mac im dunklen Modus mit Liste und Eintrag nebeneinander" loading="lazy" width="1600" height="1000">
           <figcaption><strong>Mac</strong>Eine native Mac-App mit Seitenleiste und eigenem Einstellungsfenster.</figcaption>
         </figure>
-        <figure class="device ipad">
-          <img src="../img/de/ipad-detail.jpg" alt="Renew auf dem iPad mit Liste und Eintrag nebeneinander" loading="lazy" width="1100" height="1466">
+        <figure class="device ipad reveal">
+          <img src="../img/de/ipad-detail.jpg" alt="Renew auf dem iPad mit Liste und Eintrag nebeneinander" loading="lazy" width="1100" height="1467">
           <figcaption><strong>iPad</strong>Deine Liste und der ausgewählte Eintrag nebeneinander.</figcaption>
         </figure>
       </div>
 
-      <div class="duo">
+      <div class="duo reveal">
         <div class="duo-text">
-          <p class="eyebrow">Neu</p>
+          <p class="eyebrow">Faltbar</p>
           <h3>Gemacht für das iPhone Duo</h3>
-          <p>Zugeklappt zeigt Renew deine Liste auf dem Außendisplay. Aufgeklappt öffnet sich der dringendste Eintrag direkt neben der Liste. Klappst du es wieder zu, bist du zurück bei deiner Liste.</p>
+          <p>Zugeklappt zeigt Renew deine Liste auf dem Außendisplay. Klappst du es auf, öffnet sich die Übersicht direkt neben der Liste. Klappst du es wieder zu, bist du zurück bei deiner Liste.</p>
         </div>
         <div class="duo-art">
           <figure><img src="../img/de/duo-outer.jpg" alt="Renew auf dem Außendisplay des iPhone Duo" loading="lazy" width="560" height="815"><figcaption>Zugeklappt</figcaption></figure>
-          <figure><img src="../img/de/duo-inner.jpg" alt="Renew auf dem aufgeklappten iPhone Duo mit Liste und Eintrag nebeneinander" loading="lazy" width="1200" height="844"><figcaption>Aufgeklappt</figcaption></figure>
+          <figure><img src="../img/de/duo-inner.jpg" alt="Renew auf dem aufgeklappten iPhone Duo mit Liste und Übersicht nebeneinander" loading="lazy" width="1200" height="844"><figcaption>Aufgeklappt</figcaption></figure>
         </div>
       </div>
     </div>
@@ -261,7 +327,7 @@
   </section>
 
   <section class="section privacy-band">
-    <div class="wrap privacy-inner">
+    <div class="wrap privacy-inner reveal">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/></svg>
       <div>
         <h2>Deine Daten gehören dir</h2>
@@ -270,10 +336,18 @@
     </div>
   </section>
 
-  <section id="support" class="section">
-    <div class="wrap support-inner">
-      <h2 class="section-title">Fragen oder Ideen?</h2>
-      <p class="section-lead">Lies die <a href="support.html">häufigen Fragen</a> oder <a href="https://github.com/ehcrea/renew-site/issues">erstelle ein Issue</a> (auf Englisch), um einen Fehler zu melden oder eine Funktion vorzuschlagen.</p>
+  <section class="final">
+    <div class="wrap final-inner reveal">
+      <img src="../icon.png" alt="" width="96" height="96">
+      <h2>Fang heute mit einem Filter an.</h2>
+      <p>Ein Kauf für iPhone, iPad und Mac. Kein Abo, kein Konto, keine Werbung.</p>
+      <div class="cta">
+          <a class="store-btn" href="https://apps.apple.com/app/id6824169435" aria-label="Laden im App Store">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.6 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.3-.88-2.28-3.52zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.93.58-2.55 1.31-.56.64-1.05 1.68-.92 2.67.97.08 1.96-.49 2.57-1.22z"/></svg>
+            <span><small>Laden im</small>App Store</span>
+          </a>
+      </div>
+      <p class="support-line">Lies die <a href="support.html">häufigen Fragen</a> oder <a href="https://github.com/ehcrea/renew-site/issues">erstelle ein Issue</a> (auf Englisch), um einen Fehler zu melden oder eine Funktion vorzuschlagen.</p>
     </div>
   </section>
 </main>
@@ -301,6 +375,66 @@
       try { localStorage.setItem('renew-lang', a.dataset.lang); } catch (e) {}
     });
   });
+
+  (function () {
+    var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var io = 'IntersectionObserver' in window;
+
+    // Fade sections in as they scroll into view.
+    var items = document.querySelectorAll('.reveal');
+    if (calm || !io) {
+      items.forEach(function (el) { el.classList.add('in'); });
+    } else {
+      document.documentElement.classList.add('js-reveal');
+      var seen = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); }
+        });
+      }, { rootMargin: '0px 0px -8% 0px' });
+      items.forEach(function (el) { seen.observe(el); });
+    }
+
+    // The hero ring: life runs out, the item is replaced, the ring fills up again.
+    var card = document.querySelector('.ring-card');
+    if (card && !calm) {
+      var fill = card.querySelector('.ring-fill'), num = card.querySelector('.ring-num b');
+      var FULL = 182, t0 = null;
+      var color = function (f) { return f > 0.3 ? 'var(--ok)' : f > 0.1 ? 'var(--soon)' : 'var(--late)'; };
+      var frame = function (now) {
+        if (t0 === null) t0 = now;
+        var t = ((now - t0) / 1000) % 7, f;
+        if (t < 4.2) { f = 1 - t / 4.2; card.classList.remove('done'); }
+        else if (t < 5.2) { f = 0; card.classList.add('done'); }
+        else { var k = Math.min(1, (t - 5.2) / 0.9); f = 1 - Math.pow(1 - k, 3); }
+        fill.style.strokeDashoffset = (100 - f * 100).toFixed(2);
+        fill.style.stroke = color(f);
+        num.textContent = Math.round(f * FULL);
+        requestAnimationFrame(frame);
+      };
+      requestAnimationFrame(frame);
+    }
+
+    // The preview video plays (muted) while it's on screen.
+    var video = document.getElementById('preview');
+    if (video) {
+      if (io && !calm) {
+        new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { video.play().catch(function () {}); } else { video.pause(); }
+          });
+        }, { threshold: 0.35 }).observe(video);
+      } else {
+        video.controls = true;
+      }
+      var sound = document.querySelector('.sound');
+      sound.addEventListener('click', function () {
+        video.muted = !video.muted;
+        if (!video.muted) video.play().catch(function () {});
+        sound.setAttribute('aria-pressed', String(!video.muted));
+        sound.setAttribute('aria-label', video.muted ? sound.dataset.on : sound.dataset.off);
+      });
+    }
+  })();
 </script>
 </body>
 </html>

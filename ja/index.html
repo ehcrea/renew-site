@@ -80,7 +80,7 @@
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-text">
-        <p class="eyebrow">iPhone、iPad、Mac対応</p>
+        <a class="badge" href="#overview"><span class="badge-dot"></span>1.4の新機能：概要<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
         <h1>もうフィルター交換を忘れません。</h1>
         <p class="lead">Renewは、浄水器のフィルター、歯ブラシの替えブラシ、カミソリの替刃など、消耗品の交換時期をお知らせし、交換のたびに履歴を残します。</p>
         <div class="cta">
@@ -92,8 +92,19 @@
         </div>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <img class="art-mac" src="../img/ja/mac-detail.jpg" alt="" width="1600" height="1000">
+        <img class="art-mac" src="../img/ja/mac-overview.jpg" alt="" width="1600" height="1000">
         <img class="art-phone" src="../img/ja/iphone-home.jpg" alt="" width="660" height="1434">
+        <div class="ring-card">
+          <svg class="ring" viewBox="0 0 120 120">
+            <circle class="ring-track" cx="60" cy="60" r="50"/>
+            <circle class="ring-fill" cx="60" cy="60" r="50" pathLength="100"/>
+          </svg>
+          <div class="ring-num"><b>92</b><small>残り日数</small></div>
+          <div class="ring-label">
+            <strong>冷蔵庫の浄水フィルター</strong>
+            <span class="ring-done"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>今日交換した</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -101,74 +112,129 @@
   <section class="steps">
     <div class="wrap">
       <ol class="step-list">
-        <li><span class="num">1</span><h3>消耗品を追加</h3><p>一般的な交換間隔が設定された60種類以上のテンプレートから選ぶか、自分で作成できます。</p></li>
-        <li><span class="num">2</span><h3>通知を受け取る</h3><p>交換日の好きな時刻に通知が届きます。</p></li>
-        <li><span class="num">3</span><h3>ワンタップで記録</h3><p>交換済みにすると、その日からカウントダウンが再スタートします。</p></li>
+        <li class="reveal"><span class="num">1</span><h3>消耗品を追加</h3><p>一般的な交換間隔が設定された60種類以上のテンプレートから選ぶか、自分で作成できます。</p></li>
+        <li class="reveal"><span class="num">2</span><h3>通知を受け取る</h3><p>交換日の好きな時刻に通知が届きます。</p></li>
+        <li class="reveal"><span class="num">3</span><h3>ワンタップで記録</h3><p>交換済みにすると、その日からカウントダウンが再スタートします。</p></li>
       </ol>
+    </div>
+  </section>
+
+  <section id="video" class="section video-section">
+    <div class="wrap video-inner">
+      <div class="video-frame reveal">
+        <video id="preview" src="../media/renew-preview.mp4" poster="../media/renew-preview-poster.jpg" muted loop playsinline preload="none" width="444" height="960"></video>
+        <button class="sound" type="button" data-on="サウンドをオン" data-off="サウンドをオフ" aria-label="サウンドをオン" aria-pressed="false">
+          <svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/></svg>
+          <svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>
+        </button>
+      </div>
+      <div class="video-text reveal">
+        <p class="eyebrow">動きを見る</p>
+        <h2>18秒でわかるRenew</h2>
+        <ul class="ticks">
+          <li>スワイプで交換を記録</li>
+          <li>リングがまた満タンに</li>
+          <li>期限をカレンダーに追加</li>
+          <li>60以上の登録済みアイテムから始める</li>
+        </ul>
+        <p class="muted">アプリ本体をデモモードで収録しました。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="track">
+    <div class="wrap">
+      <h2 class="section-title reveal">何を管理しますか？</h2>
+      <p class="section-lead reveal">浄水フィルターからワイパーまで、一般的な交換周期つきのアイテムを60以上用意。自分で作ることもできます。</p>
+    </div>
+    <div class="marquee" aria-label="何を管理しますか？">
+      <ul class="marquee-row"><li><span class="dot" style="background:#30b0c7"></span>空気清浄機のフィルター</li><li><span class="dot" style="background:#007aff"></span>換気フィルター</li><li><span class="dot" style="background:#00c7be"></span>加湿器のフィルター</li><li><span class="dot" style="background:#5856d6"></span>掃除機のフィルター</li><li><span class="dot" style="background:#af52de"></span>枕</li><li><span class="dot" style="background:#30b0c7"></span>エアコンフィルター</li><li><span class="dot" style="background:#007aff"></span>シャワーフィルター</li><li><span class="dot" style="background:#30b0c7"></span>シャワーヘッドの水垢取り</li><li><span class="dot" style="background:#00c7be"></span>シャワーカーテン</li><li><span class="dot" style="background:#8e8e93"></span>トイレブラシ</li><li><span class="dot" style="background:#5856d6"></span>バスタオル</li><li><span class="dot" style="background:#007aff"></span>歯ブラシ</li><li><span class="dot" style="background:#00c7be"></span>電動歯ブラシの替えブラシ</li><li><span class="dot" style="background:#8e8e93"></span>カミソリの替刃</li><li><span class="dot" style="background:#ff2d55"></span>ボディスポンジ</li><li><span class="dot" style="background:#a2845e"></span>ヘアブラシ</li><li><span class="dot" style="background:#007aff"></span>冷蔵庫の浄水フィルター</li><li><span class="dot" style="background:#30b0c7"></span>ポット型浄水器のカートリッジ</li><li><span class="dot" style="background:#ffcc00"></span>キッチンスポンジ</li><li><span class="dot" style="background:#a2845e"></span>コーヒーメーカーの除石灰</li><li><span class="dot" style="background:#ff9500"></span>レンジフードのフィルター</li><li><span class="dot" style="background:#5856d6"></span>食洗機フィルターの掃除</li><li><span class="dot" style="background:#8e8e93"></span>ワイパーブレード</li><li><span class="dot" style="background:#34c759"></span>エアコンフィルター（車）</li><li><span class="dot" style="background:#ff9500"></span>エンジンオイル</li><li><span class="dot" style="background:#8e8e93"></span>タイヤ</li><li><span class="dot" style="background:#34c759"></span>車のバッテリー</li><li><span class="dot" style="background:#ff9500"></span>バイクのオイル交換</li><li><span class="dot" style="background:#8e8e93"></span>バイクのチェーン注油</li><li><span class="dot" style="background:#30b0c7"></span>バイクのエアフィルター</li><li><span class="dot" style="background:#ff3b30"></span>バイクのブレーキパッド点検</li><li><span class="dot" style="background:#5856d6"></span>ヘルメット</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>空気清浄機のフィルター</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>換気フィルター</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>加湿器のフィルター</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>掃除機のフィルター</li><li aria-hidden="true"><span class="dot" style="background:#af52de"></span>枕</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>エアコンフィルター</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>シャワーフィルター</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>シャワーヘッドの水垢取り</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>シャワーカーテン</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>トイレブラシ</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>バスタオル</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>歯ブラシ</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>電動歯ブラシの替えブラシ</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>カミソリの替刃</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>ボディスポンジ</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>ヘアブラシ</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>冷蔵庫の浄水フィルター</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>ポット型浄水器のカートリッジ</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>キッチンスポンジ</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>コーヒーメーカーの除石灰</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>レンジフードのフィルター</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>食洗機フィルターの掃除</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>ワイパーブレード</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>エアコンフィルター（車）</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>エンジンオイル</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>タイヤ</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>車のバッテリー</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>バイクのオイル交換</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>バイクのチェーン注油</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>バイクのエアフィルター</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>バイクのブレーキパッド点検</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>ヘルメット</li></ul>
+      <ul class="marquee-row reverse"><li><span class="dot" style="background:#34c759"></span>自転車のチェーン注油</li><li><span class="dot" style="background:#8e8e93"></span>自転車のチェーン</li><li><span class="dot" style="background:#ff3b30"></span>自転車のブレーキシュー</li><li><span class="dot" style="background:#a2845e"></span>自転車のタイヤ</li><li><span class="dot" style="background:#007aff"></span>コンタクトレンズ</li><li><span class="dot" style="background:#34c759"></span>ランニングシューズ</li><li><span class="dot" style="background:#ff3b30"></span>消火器の点検</li><li><span class="dot" style="background:#ff3b30"></span>煙感知器の電池</li><li><span class="dot" style="background:#8e8e93"></span>煙感知器</li><li><span class="dot" style="background:#ff9500"></span>一酸化炭素警報器</li><li><span class="dot" style="background:#ff3b30"></span>救急箱の点検</li><li><span class="dot" style="background:#ffcc00"></span>懐中電灯の電池</li><li><span class="dot" style="background:#007aff"></span>プールのフィルター掃除</li><li><span class="dot" style="background:#34c759"></span>芝刈り機の刃の研磨</li><li><span class="dot" style="background:#30b0c7"></span>スプリンクラー点検</li><li><span class="dot" style="background:#007aff"></span>観葉植物の水やり</li><li><span class="dot" style="background:#34c759"></span>植物に肥料をやる</li><li><span class="dot" style="background:#ff2d55"></span>観葉植物の向きを変える</li><li><span class="dot" style="background:#ff3b30"></span>害虫チェック</li><li><span class="dot" style="background:#00c7be"></span>ハーブの剪定</li><li><span class="dot" style="background:#a2845e"></span>植え替え</li><li><span class="dot" style="background:#ffcc00"></span>植物育成ライト</li><li><span class="dot" style="background:#af52de"></span>プリンターのインク</li><li><span class="dot" style="background:#8e8e93"></span>キーボードとマウスの掃除</li><li><span class="dot" style="background:#5856d6"></span>イヤーチップ</li><li><span class="dot" style="background:#007aff"></span>パソコンのバックアップ確認</li><li><span class="dot" style="background:#30b0c7"></span>ペット用給水器のフィルター</li><li><span class="dot" style="background:#a2845e"></span>猫砂（全交換）</li><li><span class="dot" style="background:#007aff"></span>水槽のフィルター</li><li><span class="dot" style="background:#ff2d55"></span>おしゃぶり</li><li><span class="dot" style="background:#00c7be"></span>哺乳瓶の乳首</li><li><span class="dot" style="background:#8e8e93"></span>チャイルドシート</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>自転車のチェーン注油</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>自転車のチェーン</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>自転車のブレーキシュー</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>自転車のタイヤ</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>コンタクトレンズ</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>ランニングシューズ</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>消火器の点検</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>煙感知器の電池</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>煙感知器</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>一酸化炭素警報器</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>救急箱の点検</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>懐中電灯の電池</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>プールのフィルター掃除</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>芝刈り機の刃の研磨</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>スプリンクラー点検</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>観葉植物の水やり</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>植物に肥料をやる</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>観葉植物の向きを変える</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>害虫チェック</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>ハーブの剪定</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>植え替え</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>植物育成ライト</li><li aria-hidden="true"><span class="dot" style="background:#af52de"></span>プリンターのインク</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>キーボードとマウスの掃除</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>イヤーチップ</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>パソコンのバックアップ確認</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>ペット用給水器のフィルター</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>猫砂（全交換）</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>水槽のフィルター</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>おしゃぶり</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>哺乳瓶の乳首</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>チャイルドシート</li></ul>
+    </div>
+  </section>
+
+  <section id="overview" class="section spotlight">
+    <div class="wrap">
+      <div class="spot reveal">
+        <div class="spot-text">
+          <p class="eyebrow">1.4の新機能</p>
+          <h2>すべてをひと目で</h2>
+          <p>iPad、Mac、iPhone Duoでは「概要」に、次に交換するもの、今後の予定、期限内に交換できた割合が表示されます。「期限切れ」「まもなく」「問題なし」をタップすると、そのアイテムだけを表示できます。</p>
+        </div>
+        <img class="spot-ipad" src="../img/ja/ipad-overview.jpg" alt="iPadのRenewの概要：次のアイテム、統計、今後の予定" loading="lazy" width="1100" height="1467">
+      </div>
+      <div class="spot flip reveal">
+        <div class="spot-text">
+          <p class="eyebrow">1.4の新機能</p>
+          <h2>実際にはどれくらい持った？</h2>
+          <p>どのアイテムにも、交換ごとの実際の使用期間を予定の周期と並べたグラフがあります。そのフィルターが本当に半年ごとの交換で合っているかがわかります。</p>
+        </div>
+        <img class="spot-mac" src="../img/ja/mac-detail.jpg" alt="MacのRenewで、使用期間のグラフと履歴を表示したアイテム" loading="lazy" width="1600" height="1000">
+      </div>
     </div>
   </section>
 
   <section id="features" class="section">
     <div class="wrap">
-      <h2 class="section-title">小さなアプリで、大きな安心を</h2>
-      <p class="section-lead">フィルター、替えブラシ、替刃の管理に必要なものだけを、シンプルに。</p>
+      <h2 class="section-title reveal">小さなアプリで、大きな安心を</h2>
+      <p class="section-lead reveal">フィルター、替えブラシ、替刃の管理に必要なものだけを、シンプルに。</p>
       <div class="feature-grid">
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
           <h3>ワンタップで記録</h3>
           <p>タップかスワイプで「今日交換した」と記録、または別の日付を選べます。カウントダウンは実際に交換した日から再スタートします。</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
           <h3>あなたに合った通知</h3>
           <p>通知時刻を選べるほか、交換日の数日前に事前通知を受け取ることもできます。通知から交換済みにしたり、延期したりできます。</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 9 9"/></svg>
           <h3>ひと目でわかる</h3>
           <p>アイテムごとのリングで残りの使用期間がわかります。期限切れやまもなく交換のアイテムは上に表示されます。</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
           <h3>履歴と分析</h3>
           <p>過去の交換、それぞれの使用期間、平均使用期間を確認できます。</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
           <h3>iCloudで同期</h3>
           <p>アイテムはあなたのプライベートなiCloudアカウントで同期されます。1台だけで使いたいときは、同期をオフにできます。</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
           <h3>プライバシー重視</h3>
           <p>アカウント不要、広告なし、トラッキングなし。データはあなたのデバイスとあなた自身のiCloudにだけ保存されます。</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="8" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
           <h3>ウィジェット</h3>
           <p>次に交換が必要なものを、ホーム画面、ロック画面、Macのデスクトップで確認できます。項目をタップするとRenewで開きます。交換したら、チェックをタップするだけでアプリを開かずに記録できます。</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18"/><path d="M6 12h12"/><path d="M10 19h4"/></svg>
           <h3>カテゴリ</h3>
           <p>家、キッチン、バスルーム、車、ペットなどに分類し、ワンタップでリストを絞り込めます。</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 10h18"/><path d="M8 2v4"/><path d="M16 2v4"/><path d="M12 13v5"/><path d="M9.5 15.5h5"/></svg>
           <h3>カレンダーと購入リンク</h3>
           <p>交換日をカレンダーに追加したり、交換品を買うお店へのリンクを保存したりできます。</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg>
           <h3>Siriとショートカット</h3>
           <p>声で交換を記録したり、「Renewで次に交換するものは」と尋ねたりできます。すべてのアクションは自分のショートカットでも使えます。</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
           <h3>Spotlight</h3>
           <p>ホーム画面からアイテムを検索して、Renewで直接開けます。</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg>
           <h3>あなたの言語で</h3>
           <p>Renewはアラビア語とロシア語を含む13言語に対応しています。</p>
@@ -179,38 +245,38 @@
 
   <section class="showcase">
     <div class="wrap showcase-grid">
-      <figure><img src="../img/ja/iphone-widget.jpg" alt="iPhoneのホーム画面に置いたRenewの「次の交換」ウィジェット。冷蔵庫の浄水フィルター、キッチンスポンジ、カミソリの替刃が並んでいます" loading="lazy" width="660" height="1434"><figcaption>ホーム画面の「次の交換」ウィジェット</figcaption></figure>
-      <figure><img src="../img/ja/iphone-detail.jpg" alt="残り92日の電動歯ブラシの替えブラシを表示しているRenew" loading="lazy" width="660" height="1434"><figcaption>アイテムごとにカウントダウン</figcaption></figure>
-      <figure><img src="../img/ja/iphone-add.jpg" alt="空気清浄機のフィルターやシャワーフィルターなど、Renewのテンプレート一覧" loading="lazy" width="660" height="1434"><figcaption>すぐ使える60種類以上のテンプレート</figcaption></figure>
-      <figure><img src="../img/ja/iphone-dark.jpg" alt="ダークモードのRenew。冷蔵庫の浄水フィルターが6日超過" loading="lazy" width="660" height="1434"><figcaption>ライトとダークの外観</figcaption></figure>
+      <figure class="reveal"><img src="../img/ja/iphone-widget.jpg" alt="iPhoneのホーム画面に置いたRenewの「次の交換」ウィジェット。冷蔵庫の浄水フィルター、キッチンスポンジ、カミソリの替刃が並んでいます" loading="lazy" width="660" height="1434"><figcaption>ホーム画面の「次の交換」ウィジェット</figcaption></figure>
+      <figure class="reveal"><img src="../img/ja/iphone-detail.jpg" alt="残り92日の電動歯ブラシの替えブラシを表示しているRenew" loading="lazy" width="660" height="1434"><figcaption>アイテムごとにカウントダウン</figcaption></figure>
+      <figure class="reveal"><img src="../img/ja/iphone-add.jpg" alt="空気清浄機のフィルターやシャワーフィルターなど、Renewのテンプレート一覧" loading="lazy" width="660" height="1434"><figcaption>すぐ使える60種類以上のテンプレート</figcaption></figure>
+      <figure class="reveal"><img src="../img/ja/iphone-dark.jpg" alt="ダークモードのRenew。冷蔵庫の浄水フィルターが6日超過" loading="lazy" width="660" height="1434"><figcaption>ライトとダークの外観</figcaption></figure>
     </div>
   </section>
 
   <section id="devices" class="section">
     <div class="wrap">
-      <h2 class="section-title">どの画面でも、ひとつのアプリで</h2>
-      <p class="section-lead">一度の購入で、iPhone、iPad、MacでRenewを使えます。それぞれネイティブアプリで、iCloudで同期されます。</p>
+      <h2 class="section-title reveal">どの画面でも、ひとつのアプリで</h2>
+      <p class="section-lead reveal">一度の購入で、iPhone、iPad、MacでRenewを使えます。それぞれネイティブアプリで、iCloudで同期されます。</p>
 
       <div class="device-row">
-        <figure class="device mac">
+        <figure class="device mac reveal">
           <img src="../img/ja/mac-dark.jpg" alt="ダークモードのMacで、リストとアイテムを並べて表示しているRenew" loading="lazy" width="1600" height="1000">
           <figcaption><strong>Mac</strong>サイドバーと専用の設定ウインドウを備えたネイティブのMacアプリ。</figcaption>
         </figure>
-        <figure class="device ipad">
-          <img src="../img/ja/ipad-detail.jpg" alt="iPadで、リストとアイテムを並べて表示しているRenew" loading="lazy" width="1100" height="1466">
+        <figure class="device ipad reveal">
+          <img src="../img/ja/ipad-detail.jpg" alt="iPadで、リストとアイテムを並べて表示しているRenew" loading="lazy" width="1100" height="1467">
           <figcaption><strong>iPad</strong>リストと選んだアイテムを並べて表示。</figcaption>
         </figure>
       </div>
 
-      <div class="duo">
+      <div class="duo reveal">
         <div class="duo-text">
-          <p class="eyebrow">新登場</p>
+          <p class="eyebrow">折りたたみ</p>
           <h3>iPhone Duoに対応</h3>
-          <p>閉じているときは外側の画面にリストを表示。開くと、いちばん急ぎのアイテムがリストのすぐ横に開きます。もう一度閉じれば、リストに戻ります。</p>
+          <p>閉じているときは外側の画面にリストを表示。開くとリストのすぐ隣に「概要」が開きます。もう一度閉じればリストに戻ります。</p>
         </div>
         <div class="duo-art">
           <figure><img src="../img/ja/duo-outer.jpg" alt="iPhone Duoの外側の画面に表示されたRenew" loading="lazy" width="560" height="815"><figcaption>閉じた状態</figcaption></figure>
-          <figure><img src="../img/ja/duo-inner.jpg" alt="開いたiPhone Duoで、リストとアイテムを並べて表示しているRenew" loading="lazy" width="1200" height="844"><figcaption>開いた状態</figcaption></figure>
+          <figure><img src="../img/ja/duo-inner.jpg" alt="開いたiPhone DuoのRenew：リストと概要が並んで表示" loading="lazy" width="1200" height="844"><figcaption>開いた状態</figcaption></figure>
         </div>
       </div>
     </div>
@@ -261,7 +327,7 @@
   </section>
 
   <section class="section privacy-band">
-    <div class="wrap privacy-inner">
+    <div class="wrap privacy-inner reveal">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/></svg>
       <div>
         <h2>あなたのデータは、あなたのもの</h2>
@@ -270,10 +336,18 @@
     </div>
   </section>
 
-  <section id="support" class="section">
-    <div class="wrap support-inner">
-      <h2 class="section-title">ご質問やご意見は</h2>
-      <p class="section-lead"><a href="support.html">よくある質問</a>をご覧いただくか、<a href="https://github.com/ehcrea/renew-site/issues">Issueを作成</a>（英語）して不具合の報告や機能の提案をお寄せください。</p>
+  <section class="final">
+    <div class="wrap final-inner reveal">
+      <img src="../icon.png" alt="" width="96" height="96">
+      <h2>まずはフィルターひとつから。</h2>
+      <p>iPhone、iPad、Macで使える買い切り。サブスクなし、アカウント不要、広告なし。</p>
+      <div class="cta">
+          <a class="store-btn" href="https://apps.apple.com/app/id6824169435" aria-label="App Storeから ダウンロード">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.6 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.3-.88-2.28-3.52zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.93.58-2.55 1.31-.56.64-1.05 1.68-.92 2.67.97.08 1.96-.49 2.57-1.22z"/></svg>
+            <span><small>App Storeから</small>ダウンロード</span>
+          </a>
+      </div>
+      <p class="support-line"><a href="support.html">よくある質問</a>をご覧いただくか、<a href="https://github.com/ehcrea/renew-site/issues">Issueを作成</a>（英語）して不具合の報告や機能の提案をお寄せください。</p>
     </div>
   </section>
 </main>
@@ -301,6 +375,66 @@
       try { localStorage.setItem('renew-lang', a.dataset.lang); } catch (e) {}
     });
   });
+
+  (function () {
+    var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var io = 'IntersectionObserver' in window;
+
+    // Fade sections in as they scroll into view.
+    var items = document.querySelectorAll('.reveal');
+    if (calm || !io) {
+      items.forEach(function (el) { el.classList.add('in'); });
+    } else {
+      document.documentElement.classList.add('js-reveal');
+      var seen = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); }
+        });
+      }, { rootMargin: '0px 0px -8% 0px' });
+      items.forEach(function (el) { seen.observe(el); });
+    }
+
+    // The hero ring: life runs out, the item is replaced, the ring fills up again.
+    var card = document.querySelector('.ring-card');
+    if (card && !calm) {
+      var fill = card.querySelector('.ring-fill'), num = card.querySelector('.ring-num b');
+      var FULL = 182, t0 = null;
+      var color = function (f) { return f > 0.3 ? 'var(--ok)' : f > 0.1 ? 'var(--soon)' : 'var(--late)'; };
+      var frame = function (now) {
+        if (t0 === null) t0 = now;
+        var t = ((now - t0) / 1000) % 7, f;
+        if (t < 4.2) { f = 1 - t / 4.2; card.classList.remove('done'); }
+        else if (t < 5.2) { f = 0; card.classList.add('done'); }
+        else { var k = Math.min(1, (t - 5.2) / 0.9); f = 1 - Math.pow(1 - k, 3); }
+        fill.style.strokeDashoffset = (100 - f * 100).toFixed(2);
+        fill.style.stroke = color(f);
+        num.textContent = Math.round(f * FULL);
+        requestAnimationFrame(frame);
+      };
+      requestAnimationFrame(frame);
+    }
+
+    // The preview video plays (muted) while it's on screen.
+    var video = document.getElementById('preview');
+    if (video) {
+      if (io && !calm) {
+        new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { video.play().catch(function () {}); } else { video.pause(); }
+          });
+        }, { threshold: 0.35 }).observe(video);
+      } else {
+        video.controls = true;
+      }
+      var sound = document.querySelector('.sound');
+      sound.addEventListener('click', function () {
+        video.muted = !video.muted;
+        if (!video.muted) video.play().catch(function () {});
+        sound.setAttribute('aria-pressed', String(!video.muted));
+        sound.setAttribute('aria-label', video.muted ? sound.dataset.on : sound.dataset.off);
+      });
+    }
+  })();
 </script>
 </body>
 </html>

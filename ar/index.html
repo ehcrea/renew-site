@@ -80,7 +80,7 @@
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-text">
-        <p class="eyebrow">لأجهزة iPhone وiPad وMac</p>
+        <a class="badge" href="#overview"><span class="badge-dot"></span>الجديد في 1.4: نظرة عامة<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
         <h1>لا تنسَ تغيير الفلتر بعد اليوم.</h1>
         <p class="lead">يذكّرك Renew عندما يحين وقت استبدال الأشياء التي تبلى، مثل فلاتر الماء ورؤوس فرش الأسنان وشفرات الحلاقة، ويحتفظ بسجل لكل عملية استبدال.</p>
         <div class="cta">
@@ -92,8 +92,19 @@
         </div>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <img class="art-mac" src="../img/ar/mac-detail.jpg" alt="" width="1600" height="1000">
+        <img class="art-mac" src="../img/ar/mac-overview.jpg" alt="" width="1600" height="1000">
         <img class="art-phone" src="../img/ar/iphone-home.jpg" alt="" width="660" height="1434">
+        <div class="ring-card">
+          <svg class="ring" viewBox="0 0 120 120">
+            <circle class="ring-track" cx="60" cy="60" r="50"/>
+            <circle class="ring-fill" cx="60" cy="60" r="50" pathLength="100"/>
+          </svg>
+          <div class="ring-num"><b>92</b><small>أيام متبقية</small></div>
+          <div class="ring-label">
+            <strong>فلتر مياه الثلاجة</strong>
+            <span class="ring-done"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>استُبدل اليوم</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -101,74 +112,129 @@
   <section class="steps">
     <div class="wrap">
       <ol class="step-list">
-        <li><span class="num">1</span><h3>أضف ما يبلى</h3><p>اختر من بين أكثر من 60 عنصرًا جاهزًا بفترات استبدال معتادة، أو أنشئ عنصرك الخاص.</p></li>
-        <li><span class="num">2</span><h3>تلقَّ التذكير</h3><p>يصلك إشعار في تاريخ الاستحقاق، في الوقت الذي تختاره.</p></li>
-        <li><span class="num">3</span><h3>سجّله بنقرة واحدة</h3><p>ضع علامة الاستبدال ليبدأ العد التنازلي من جديد من ذلك اليوم.</p></li>
+        <li class="reveal"><span class="num">1</span><h3>أضف ما يبلى</h3><p>اختر من بين أكثر من 60 عنصرًا جاهزًا بفترات استبدال معتادة، أو أنشئ عنصرك الخاص.</p></li>
+        <li class="reveal"><span class="num">2</span><h3>تلقَّ التذكير</h3><p>يصلك إشعار في تاريخ الاستحقاق، في الوقت الذي تختاره.</p></li>
+        <li class="reveal"><span class="num">3</span><h3>سجّله بنقرة واحدة</h3><p>ضع علامة الاستبدال ليبدأ العد التنازلي من جديد من ذلك اليوم.</p></li>
       </ol>
+    </div>
+  </section>
+
+  <section id="video" class="section video-section">
+    <div class="wrap video-inner">
+      <div class="video-frame reveal">
+        <video id="preview" src="../media/renew-preview.mp4" poster="../media/renew-preview-poster.jpg" muted loop playsinline preload="none" width="444" height="960"></video>
+        <button class="sound" type="button" data-on="تشغيل الصوت" data-off="إيقاف الصوت" aria-label="تشغيل الصوت" aria-pressed="false">
+          <svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/></svg>
+          <svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>
+        </button>
+      </div>
+      <div class="video-text reveal">
+        <p class="eyebrow">شاهده أثناء العمل</p>
+        <h2>Renew في 18 ثانية</h2>
+        <ul class="ticks">
+          <li>اسحب لتسجيل الاستبدال</li>
+          <li>شاهد الحلقة تمتلئ من جديد</li>
+          <li>أضف موعد الاستحقاق إلى التقويم</li>
+          <li>ابدأ بأكثر من 60 عنصرًا جاهزًا</li>
+        </ul>
+        <p class="muted">مسجّل من التطبيق نفسه في وضع العرض التجريبي.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="track">
+    <div class="wrap">
+      <h2 class="section-title reveal">ما الذي ستتابعه؟</h2>
+      <p class="section-lead reveal">أكثر من 60 عنصرًا جاهزًا بفترات استبدال معتادة، من فلاتر المياه إلى مساحات الزجاج. أو أنشئ عناصرك الخاصة.</p>
+    </div>
+    <div class="marquee" aria-label="ما الذي ستتابعه؟">
+      <ul class="marquee-row"><li><span class="dot" style="background:#30b0c7"></span>فلتر منقي الهواء</li><li><span class="dot" style="background:#007aff"></span>فلتر التهوية</li><li><span class="dot" style="background:#00c7be"></span>فلتر مرطب الهواء</li><li><span class="dot" style="background:#5856d6"></span>فلتر المكنسة الكهربائية</li><li><span class="dot" style="background:#af52de"></span>الوسائد</li><li><span class="dot" style="background:#30b0c7"></span>فلتر مكيف الهواء</li><li><span class="dot" style="background:#007aff"></span>فلتر الدش</li><li><span class="dot" style="background:#30b0c7"></span>إزالة الترسبات من رأس الدش</li><li><span class="dot" style="background:#00c7be"></span>بطانة ستارة الدش</li><li><span class="dot" style="background:#8e8e93"></span>فرشاة المرحاض</li><li><span class="dot" style="background:#5856d6"></span>مناشف الحمام</li><li><span class="dot" style="background:#007aff"></span>فرشاة الأسنان</li><li><span class="dot" style="background:#00c7be"></span>رأس فرشاة الأسنان الكهربائية</li><li><span class="dot" style="background:#8e8e93"></span>شفرات الحلاقة</li><li><span class="dot" style="background:#ff2d55"></span>ليفة / إسفنجة الاستحمام</li><li><span class="dot" style="background:#a2845e"></span>فرشاة الشعر</li><li><span class="dot" style="background:#007aff"></span>فلتر مياه الثلاجة</li><li><span class="dot" style="background:#30b0c7"></span>فلتر إبريق الماء</li><li><span class="dot" style="background:#ffcc00"></span>إسفنجة المطبخ</li><li><span class="dot" style="background:#a2845e"></span>إزالة الترسبات من آلة القهوة</li><li><span class="dot" style="background:#ff9500"></span>فلتر شفاط المطبخ</li><li><span class="dot" style="background:#5856d6"></span>تنظيف فلتر غسالة الصحون</li><li><span class="dot" style="background:#8e8e93"></span>شفرات المساحات</li><li><span class="dot" style="background:#34c759"></span>فلتر هواء المقصورة</li><li><span class="dot" style="background:#ff9500"></span>زيت المحرك</li><li><span class="dot" style="background:#8e8e93"></span>الإطارات</li><li><span class="dot" style="background:#34c759"></span>بطارية السيارة</li><li><span class="dot" style="background:#ff9500"></span>تغيير زيت الدراجة النارية</li><li><span class="dot" style="background:#8e8e93"></span>تشحيم سلسلة الدراجة النارية</li><li><span class="dot" style="background:#30b0c7"></span>فلتر هواء الدراجة النارية</li><li><span class="dot" style="background:#ff3b30"></span>فحص فحمات فرامل الدراجة النارية</li><li><span class="dot" style="background:#5856d6"></span>خوذة</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>فلتر منقي الهواء</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>فلتر التهوية</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>فلتر مرطب الهواء</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>فلتر المكنسة الكهربائية</li><li aria-hidden="true"><span class="dot" style="background:#af52de"></span>الوسائد</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>فلتر مكيف الهواء</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>فلتر الدش</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>إزالة الترسبات من رأس الدش</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>بطانة ستارة الدش</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>فرشاة المرحاض</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>مناشف الحمام</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>فرشاة الأسنان</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>رأس فرشاة الأسنان الكهربائية</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>شفرات الحلاقة</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>ليفة / إسفنجة الاستحمام</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>فرشاة الشعر</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>فلتر مياه الثلاجة</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>فلتر إبريق الماء</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>إسفنجة المطبخ</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>إزالة الترسبات من آلة القهوة</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>فلتر شفاط المطبخ</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>تنظيف فلتر غسالة الصحون</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>شفرات المساحات</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>فلتر هواء المقصورة</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>زيت المحرك</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>الإطارات</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>بطارية السيارة</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>تغيير زيت الدراجة النارية</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>تشحيم سلسلة الدراجة النارية</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>فلتر هواء الدراجة النارية</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>فحص فحمات فرامل الدراجة النارية</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>خوذة</li></ul>
+      <ul class="marquee-row reverse"><li><span class="dot" style="background:#34c759"></span>تشحيم سلسلة الدراجة</li><li><span class="dot" style="background:#8e8e93"></span>سلسلة الدراجة</li><li><span class="dot" style="background:#ff3b30"></span>فحمات فرامل الدراجة</li><li><span class="dot" style="background:#a2845e"></span>إطارات الدراجة</li><li><span class="dot" style="background:#007aff"></span>العدسات اللاصقة</li><li><span class="dot" style="background:#34c759"></span>أحذية الجري</li><li><span class="dot" style="background:#ff3b30"></span>فحص طفاية الحريق</li><li><span class="dot" style="background:#ff3b30"></span>بطارية كاشف الدخان</li><li><span class="dot" style="background:#8e8e93"></span>كاشف الدخان</li><li><span class="dot" style="background:#ff9500"></span>كاشف أول أكسيد الكربون</li><li><span class="dot" style="background:#ff3b30"></span>فحص حقيبة الإسعافات الأولية</li><li><span class="dot" style="background:#ffcc00"></span>بطاريات المصباح اليدوي</li><li><span class="dot" style="background:#007aff"></span>تنظيف فلتر المسبح</li><li><span class="dot" style="background:#34c759"></span>شحذ شفرة جزازة العشب</li><li><span class="dot" style="background:#30b0c7"></span>فحص رشاشات المياه</li><li><span class="dot" style="background:#007aff"></span>سقي النباتات المنزلية</li><li><span class="dot" style="background:#34c759"></span>تسميد النباتات</li><li><span class="dot" style="background:#ff2d55"></span>تدوير النباتات المنزلية</li><li><span class="dot" style="background:#ff3b30"></span>فحص الآفات</li><li><span class="dot" style="background:#00c7be"></span>تقليم الأعشاب</li><li><span class="dot" style="background:#a2845e"></span>إعادة زراعة النباتات في أصص</li><li><span class="dot" style="background:#ffcc00"></span>مصباح إنماء النباتات</li><li><span class="dot" style="background:#af52de"></span>حبر الطابعة</li><li><span class="dot" style="background:#8e8e93"></span>تنظيف لوحة المفاتيح والماوس</li><li><span class="dot" style="background:#5856d6"></span>أطراف سماعات الأذن</li><li><span class="dot" style="background:#007aff"></span>فحص النسخ الاحتياطي للكمبيوتر</li><li><span class="dot" style="background:#30b0c7"></span>فلتر نافورة الحيوانات الأليفة</li><li><span class="dot" style="background:#a2845e"></span>رمل القطط (تغيير كامل)</li><li><span class="dot" style="background:#007aff"></span>فلتر حوض السمك</li><li><span class="dot" style="background:#ff2d55"></span>لهّاية</li><li><span class="dot" style="background:#00c7be"></span>حلمات الرضاعة</li><li><span class="dot" style="background:#8e8e93"></span>مقعد السيارة للطفل</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>تشحيم سلسلة الدراجة</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>سلسلة الدراجة</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>فحمات فرامل الدراجة</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>إطارات الدراجة</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>العدسات اللاصقة</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>أحذية الجري</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>فحص طفاية الحريق</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>بطارية كاشف الدخان</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>كاشف الدخان</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>كاشف أول أكسيد الكربون</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>فحص حقيبة الإسعافات الأولية</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>بطاريات المصباح اليدوي</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>تنظيف فلتر المسبح</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>شحذ شفرة جزازة العشب</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>فحص رشاشات المياه</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>سقي النباتات المنزلية</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>تسميد النباتات</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>تدوير النباتات المنزلية</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>فحص الآفات</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>تقليم الأعشاب</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>إعادة زراعة النباتات في أصص</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>مصباح إنماء النباتات</li><li aria-hidden="true"><span class="dot" style="background:#af52de"></span>حبر الطابعة</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>تنظيف لوحة المفاتيح والماوس</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>أطراف سماعات الأذن</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>فحص النسخ الاحتياطي للكمبيوتر</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>فلتر نافورة الحيوانات الأليفة</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>رمل القطط (تغيير كامل)</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>فلتر حوض السمك</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>لهّاية</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>حلمات الرضاعة</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>مقعد السيارة للطفل</li></ul>
+    </div>
+  </section>
+
+  <section id="overview" class="section spotlight">
+    <div class="wrap">
+      <div class="spot reveal">
+        <div class="spot-text">
+          <p class="eyebrow">الجديد في 1.4</p>
+          <h2>كل شيء بنظرة واحدة</h2>
+          <p>على iPad وMac وiPhone Duo، تعرض النظرة العامة ما يحين موعده تاليًا وما هو قادم ومدى التزامك بالاستبدال في الوقت المحدد. اضغط على متأخر أو مستحق قريبًا أو كل شيء على ما يرام لرؤية تلك العناصر فقط.</p>
+        </div>
+        <img class="spot-ipad" src="../img/ar/ipad-overview.jpg" alt="النظرة العامة في Renew على iPad: العنصر التالي والإحصاءات والجدول الزمني" loading="lazy" width="1100" height="1467">
+      </div>
+      <div class="spot flip reveal">
+        <div class="spot-text">
+          <p class="eyebrow">الجديد في 1.4</p>
+          <h2>كم دام فعلًا؟</h2>
+          <p>لكل عنصر رسم بياني يوضح كم دام كل استبدال بجانب الفترة المخطط لها. هكذا تعرف إن كان ذلك الفلتر يحتاج فعلًا إلى تغيير كل ستة أشهر.</p>
+        </div>
+        <img class="spot-mac" src="../img/ar/mac-detail.jpg" alt="Renew على Mac يعرض عنصرًا مع رسم مدة الاستخدام والسجل" loading="lazy" width="1600" height="1000">
+      </div>
     </div>
   </section>
 
   <section id="features" class="section">
     <div class="wrap">
-      <h2 class="section-title">تطبيق صغير وراحة بال حقيقية</h2>
-      <p class="section-lead">كل ما تحتاجه لمتابعة الفلاتر ورؤوس الفرش والشفرات، ولا شيء زائد.</p>
+      <h2 class="section-title reveal">تطبيق صغير وراحة بال حقيقية</h2>
+      <p class="section-lead reveal">كل ما تحتاجه لمتابعة الفلاتر ورؤوس الفرش والشفرات، ولا شيء زائد.</p>
       <div class="feature-grid">
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
           <h3>سجّل بنقرة واحدة</h3>
           <p>انقر أو اسحب لتضع علامة على أن شيئًا ما استُبدل اليوم، أو اختر تاريخًا آخر. يبدأ العد التنازلي من اليوم الذي استبدلته فيه فعلًا.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
           <h3>تذكيرات تناسبك</h3>
           <p>اختر وقت التذكير، واحصل على تنبيه مسبق اختياري قبل الموعد بأيام، وضع علامة الاستبدال أو أجّل التذكير مباشرة من الإشعار.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 9 9"/></svg>
           <h3>اعرف المستحق بنظرة واحدة</h3>
           <p>تُظهر حلقة لكل عنصر المدة المتبقية من عمره. تظهر العناصر المتأخرة والمستحقة قريبًا في الأعلى.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
           <h3>السجل والإحصاءات</h3>
           <p>اطّلع على كل عملية استبدال سابقة، والمدة التي دامتها كل واحدة، ومتوسط العمر.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
           <h3>مزامنة مع iCloud</h3>
           <p>تبقى عناصرك متزامنة عبر حساب iCloud الخاص بك. تفضّل إبقاءها على جهاز واحد؟ أوقف المزامنة.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
           <h3>الخصوصية أولًا</h3>
           <p>بلا حساب، بلا إعلانات، بلا تتبّع. تبقى بياناتك على أجهزتك وفي iCloud الخاص بك.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="8" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
           <h3>الأدوات</h3>
           <p>اعرف المستحق التالي على الشاشة الرئيسية أو شاشة القفل أو سطح مكتب Mac. انقر على عنصر لفتحه في Renew. هل استبدلت شيئًا؟ اضغط على علامة الاختيار لتسجيله دون فتح التطبيق.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18"/><path d="M6 12h12"/><path d="M10 19h4"/></svg>
           <h3>الفئات</h3>
           <p>رتّب العناصر في فئات مثل المنزل والمطبخ والحمام والسيارة والحيوانات الأليفة وغيرها، ثم صفِّ قائمتك بنقرة واحدة.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 10h18"/><path d="M8 2v4"/><path d="M16 2v4"/><path d="M12 13v5"/><path d="M9.5 15.5h5"/></svg>
           <h3>التقويم وروابط الشراء</h3>
           <p>أضف موعد الاستحقاق إلى تقويمك، واحفظ رابطًا لمكان شراء كل بديل.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg>
           <h3>Siri والاختصارات</h3>
           <p>سجّل الاستبدال بصوتك أو اسأل «ما المستحق التالي في Renew». وكل الإجراءات جاهزة أيضًا للاستخدام في اختصاراتك الخاصة.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
           <h3>Spotlight</h3>
           <p>ابحث عن عنصر من الشاشة الرئيسية وافتحه مباشرةً في Renew.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg>
           <h3>بلغتك</h3>
           <p>يتحدث Renew 13 لغة، منها العربية والروسية.</p>
@@ -179,38 +245,38 @@
 
   <section class="showcase">
     <div class="wrap showcase-grid">
-      <figure><img src="../img/ar/iphone-widget.jpg" alt="أداة «الاستحقاق التالي» من Renew على الشاشة الرئيسية لـ iPhone، تعرض فلتر مياه الثلاجة وإسفنجة المطبخ وشفرات الحلاقة" loading="lazy" width="660" height="1434"><figcaption>أداة «الاستحقاق التالي» على شاشتك الرئيسية</figcaption></figure>
-      <figure><img src="../img/ar/iphone-detail.jpg" alt="Renew يعرض رأس فرشاة أسنان كهربائية متبقٍ له 89 يومًا" loading="lazy" width="660" height="1434"><figcaption>لكل عنصر عدّه التنازلي الخاص</figcaption></figure>
-      <figure><img src="../img/ar/iphone-add.jpg" alt="قائمة Renew للعناصر الجاهزة مثل فلتر منقي الهواء وفلتر الدش" loading="lazy" width="660" height="1434"><figcaption>أكثر من 60 عنصرًا جاهزًا للبدء</figcaption></figure>
-      <figure><img src="../img/ar/iphone-dark.jpg" alt="Renew في الوضع الداكن يعرض فلتر مياه الثلاجة متأخرًا عن موعده" loading="lazy" width="660" height="1434"><figcaption>مظهر فاتح وداكن</figcaption></figure>
+      <figure class="reveal"><img src="../img/ar/iphone-widget.jpg" alt="أداة «الاستحقاق التالي» من Renew على الشاشة الرئيسية لـ iPhone، تعرض فلتر مياه الثلاجة وإسفنجة المطبخ وشفرات الحلاقة" loading="lazy" width="660" height="1434"><figcaption>أداة «الاستحقاق التالي» على شاشتك الرئيسية</figcaption></figure>
+      <figure class="reveal"><img src="../img/ar/iphone-detail.jpg" alt="Renew يعرض رأس فرشاة أسنان كهربائية متبقٍ له 89 يومًا" loading="lazy" width="660" height="1434"><figcaption>لكل عنصر عدّه التنازلي الخاص</figcaption></figure>
+      <figure class="reveal"><img src="../img/ar/iphone-add.jpg" alt="قائمة Renew للعناصر الجاهزة مثل فلتر منقي الهواء وفلتر الدش" loading="lazy" width="660" height="1434"><figcaption>أكثر من 60 عنصرًا جاهزًا للبدء</figcaption></figure>
+      <figure class="reveal"><img src="../img/ar/iphone-dark.jpg" alt="Renew في الوضع الداكن يعرض فلتر مياه الثلاجة متأخرًا عن موعده" loading="lazy" width="660" height="1434"><figcaption>مظهر فاتح وداكن</figcaption></figure>
     </div>
   </section>
 
   <section id="devices" class="section">
     <div class="wrap">
-      <h2 class="section-title">تطبيق واحد لكل شاشة</h2>
-      <p class="section-lead">اشترِ مرة واحدة واستخدم Renew على iPhone وiPad وMac. تطبيق أصلي على كل جهاز، متزامن عبر iCloud.</p>
+      <h2 class="section-title reveal">تطبيق واحد لكل شاشة</h2>
+      <p class="section-lead reveal">اشترِ مرة واحدة واستخدم Renew على iPhone وiPad وMac. تطبيق أصلي على كل جهاز، متزامن عبر iCloud.</p>
 
       <div class="device-row">
-        <figure class="device mac">
+        <figure class="device mac reveal">
           <img src="../img/ar/mac-dark.jpg" alt="Renew على Mac في الوضع الداكن مع القائمة وعنصر جنبًا إلى جنب" loading="lazy" width="1600" height="1000">
           <figcaption><strong>Mac</strong>تطبيق Mac أصلي بشريط جانبي ونافذة إعدادات خاصة به.</figcaption>
         </figure>
-        <figure class="device ipad">
-          <img src="../img/ar/ipad-detail.jpg" alt="Renew على iPad مع القائمة وعنصر جنبًا إلى جنب" loading="lazy" width="1100" height="1466">
+        <figure class="device ipad reveal">
+          <img src="../img/ar/ipad-detail.jpg" alt="Renew على iPad مع القائمة وعنصر جنبًا إلى جنب" loading="lazy" width="1100" height="1467">
           <figcaption><strong>iPad</strong>قائمتك والعنصر المحدد جنبًا إلى جنب.</figcaption>
         </figure>
       </div>
 
-      <div class="duo">
+      <div class="duo reveal">
         <div class="duo-text">
-          <p class="eyebrow">جديد</p>
+          <p class="eyebrow">قابل للطي</p>
           <h3>مصمم لـ iPhone Duo</h3>
-          <p>عند طيّه، يعرض Renew قائمتك على الشاشة الخارجية. افتحه فيظهر العنصر الأكثر إلحاحًا بجوار القائمة مباشرة. اطوِه مجددًا لتعود إلى قائمتك.</p>
+          <p>عند الطي، يعرض Renew قائمتك على الشاشة الخارجية. افتحه وستظهر النظرة العامة بجانب القائمة مباشرةً. اطوِه مجددًا وستعود إلى قائمتك.</p>
         </div>
         <div class="duo-art">
           <figure><img src="../img/ar/duo-outer.jpg" alt="Renew على الشاشة الخارجية لـ iPhone Duo" loading="lazy" width="560" height="815"><figcaption>مطوي</figcaption></figure>
-          <figure><img src="../img/ar/duo-inner.jpg" alt="Renew على iPhone Duo مفتوحًا مع القائمة وعنصر جنبًا إلى جنب" loading="lazy" width="1200" height="844"><figcaption>مفتوح</figcaption></figure>
+          <figure><img src="../img/ar/duo-inner.jpg" alt="Renew على iPhone Duo المفتوح مع القائمة والنظرة العامة جنبًا إلى جنب" loading="lazy" width="1200" height="844"><figcaption>مفتوح</figcaption></figure>
         </div>
       </div>
     </div>
@@ -261,7 +327,7 @@
   </section>
 
   <section class="section privacy-band">
-    <div class="wrap privacy-inner">
+    <div class="wrap privacy-inner reveal">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/></svg>
       <div>
         <h2>بياناتك ملكك</h2>
@@ -270,10 +336,18 @@
     </div>
   </section>
 
-  <section id="support" class="section">
-    <div class="wrap support-inner">
-      <h2 class="section-title">لديك أسئلة أو أفكار؟</h2>
-      <p class="section-lead">اقرأ <a href="support.html">الأسئلة الشائعة</a>، أو <a href="https://github.com/ehcrea/renew-site/issues">افتح بلاغًا</a> للإبلاغ عن خطأ أو اقتراح ميزة.</p>
+  <section class="final">
+    <div class="wrap final-inner reveal">
+      <img src="../icon.png" alt="" width="96" height="96">
+      <h2>ابدأ اليوم بفلتر واحد.</h2>
+      <p>شراء واحد لـ iPhone وiPad وMac. بلا اشتراك وبلا حساب وبلا إعلانات.</p>
+      <div class="cta">
+          <a class="store-btn" href="https://apps.apple.com/app/id6824169435" aria-label="حمّله من App Store">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.6 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.3-.88-2.28-3.52zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.93.58-2.55 1.31-.56.64-1.05 1.68-.92 2.67.97.08 1.96-.49 2.57-1.22z"/></svg>
+            <span><small>حمّله من</small>App Store</span>
+          </a>
+      </div>
+      <p class="support-line">اقرأ <a href="support.html">الأسئلة الشائعة</a>، أو <a href="https://github.com/ehcrea/renew-site/issues">افتح بلاغًا</a> للإبلاغ عن خطأ أو اقتراح ميزة.</p>
     </div>
   </section>
 </main>
@@ -301,6 +375,66 @@
       try { localStorage.setItem('renew-lang', a.dataset.lang); } catch (e) {}
     });
   });
+
+  (function () {
+    var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var io = 'IntersectionObserver' in window;
+
+    // Fade sections in as they scroll into view.
+    var items = document.querySelectorAll('.reveal');
+    if (calm || !io) {
+      items.forEach(function (el) { el.classList.add('in'); });
+    } else {
+      document.documentElement.classList.add('js-reveal');
+      var seen = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); }
+        });
+      }, { rootMargin: '0px 0px -8% 0px' });
+      items.forEach(function (el) { seen.observe(el); });
+    }
+
+    // The hero ring: life runs out, the item is replaced, the ring fills up again.
+    var card = document.querySelector('.ring-card');
+    if (card && !calm) {
+      var fill = card.querySelector('.ring-fill'), num = card.querySelector('.ring-num b');
+      var FULL = 182, t0 = null;
+      var color = function (f) { return f > 0.3 ? 'var(--ok)' : f > 0.1 ? 'var(--soon)' : 'var(--late)'; };
+      var frame = function (now) {
+        if (t0 === null) t0 = now;
+        var t = ((now - t0) / 1000) % 7, f;
+        if (t < 4.2) { f = 1 - t / 4.2; card.classList.remove('done'); }
+        else if (t < 5.2) { f = 0; card.classList.add('done'); }
+        else { var k = Math.min(1, (t - 5.2) / 0.9); f = 1 - Math.pow(1 - k, 3); }
+        fill.style.strokeDashoffset = (100 - f * 100).toFixed(2);
+        fill.style.stroke = color(f);
+        num.textContent = Math.round(f * FULL);
+        requestAnimationFrame(frame);
+      };
+      requestAnimationFrame(frame);
+    }
+
+    // The preview video plays (muted) while it's on screen.
+    var video = document.getElementById('preview');
+    if (video) {
+      if (io && !calm) {
+        new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { video.play().catch(function () {}); } else { video.pause(); }
+          });
+        }, { threshold: 0.35 }).observe(video);
+      } else {
+        video.controls = true;
+      }
+      var sound = document.querySelector('.sound');
+      sound.addEventListener('click', function () {
+        video.muted = !video.muted;
+        if (!video.muted) video.play().catch(function () {});
+        sound.setAttribute('aria-pressed', String(!video.muted));
+        sound.setAttribute('aria-label', video.muted ? sound.dataset.on : sound.dataset.off);
+      });
+    }
+  })();
 </script>
 </body>
 </html>

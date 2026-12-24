@@ -94,7 +94,7 @@
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-text">
-        <p class="eyebrow">For iPhone, iPad and Mac</p>
+        <a class="badge" href="#overview"><span class="badge-dot"></span>New in 1.4: the Overview<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
         <h1>Never forget to change a filter again.</h1>
         <p class="lead">Renew reminds you when it's time to replace the things that wear out, like water filters, toothbrush heads and razor blades, and keeps a history of every replacement.</p>
         <div class="cta">
@@ -106,8 +106,19 @@
         </div>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <img class="art-mac" src="img/mac-detail.jpg" alt="" width="1600" height="1000">
+        <img class="art-mac" src="img/mac-overview.jpg" alt="" width="1600" height="1000">
         <img class="art-phone" src="img/iphone-home.jpg" alt="" width="660" height="1434">
+        <div class="ring-card">
+          <svg class="ring" viewBox="0 0 120 120">
+            <circle class="ring-track" cx="60" cy="60" r="50"/>
+            <circle class="ring-fill" cx="60" cy="60" r="50" pathLength="100"/>
+          </svg>
+          <div class="ring-num"><b>92</b><small>days left</small></div>
+          <div class="ring-label">
+            <strong>Fridge water filter</strong>
+            <span class="ring-done"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Replaced today</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -115,74 +126,129 @@
   <section class="steps">
     <div class="wrap">
       <ol class="step-list">
-        <li><span class="num">1</span><h3>Add what wears out</h3><p>Pick from over 60 ready-made items with typical replacement intervals, or create your own.</p></li>
-        <li><span class="num">2</span><h3>Get reminded</h3><p>A notification arrives on the due date, at the time you choose.</p></li>
-        <li><span class="num">3</span><h3>Log it in one tap</h3><p>Mark it as replaced and the countdown starts again from that day.</p></li>
+        <li class="reveal"><span class="num">1</span><h3>Add what wears out</h3><p>Pick from over 60 ready-made items with typical replacement intervals, or create your own.</p></li>
+        <li class="reveal"><span class="num">2</span><h3>Get reminded</h3><p>A notification arrives on the due date, at the time you choose.</p></li>
+        <li class="reveal"><span class="num">3</span><h3>Log it in one tap</h3><p>Mark it as replaced and the countdown starts again from that day.</p></li>
       </ol>
+    </div>
+  </section>
+
+  <section id="video" class="section video-section">
+    <div class="wrap video-inner">
+      <div class="video-frame reveal">
+        <video id="preview" src="media/renew-preview.mp4" poster="media/renew-preview-poster.jpg" muted loop playsinline preload="none" width="444" height="960"></video>
+        <button class="sound" type="button" data-on="Turn sound on" data-off="Turn sound off" aria-label="Turn sound on" aria-pressed="false">
+          <svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/></svg>
+          <svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>
+        </button>
+      </div>
+      <div class="video-text reveal">
+        <p class="eyebrow">See it in action</p>
+        <h2>Renew in 18 seconds</h2>
+        <ul class="ticks">
+          <li>Swipe to log a replacement</li>
+          <li>Watch the ring fill up again</li>
+          <li>Add the due date to your calendar</li>
+          <li>Start from over 60 ready-made items</li>
+        </ul>
+        <p class="muted">Recorded in the app itself, in demo mode.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="track">
+    <div class="wrap">
+      <h2 class="section-title reveal">What will you keep track of?</h2>
+      <p class="section-lead reveal">Over 60 ready-made items with typical intervals, from water filters to wiper blades. Or create your own.</p>
+    </div>
+    <div class="marquee" aria-label="What will you keep track of?">
+      <ul class="marquee-row"><li><span class="dot" style="background:#30b0c7"></span>Air purifier filter</li><li><span class="dot" style="background:#007aff"></span>Ventilation filter</li><li><span class="dot" style="background:#00c7be"></span>Humidifier filter</li><li><span class="dot" style="background:#5856d6"></span>Vacuum filter</li><li><span class="dot" style="background:#af52de"></span>Pillows</li><li><span class="dot" style="background:#30b0c7"></span>Air conditioner filter</li><li><span class="dot" style="background:#007aff"></span>Shower filter</li><li><span class="dot" style="background:#30b0c7"></span>Shower head descaling</li><li><span class="dot" style="background:#00c7be"></span>Shower curtain liner</li><li><span class="dot" style="background:#8e8e93"></span>Toilet brush</li><li><span class="dot" style="background:#5856d6"></span>Bath towels</li><li><span class="dot" style="background:#007aff"></span>Toothbrush</li><li><span class="dot" style="background:#00c7be"></span>Electric toothbrush head</li><li><span class="dot" style="background:#8e8e93"></span>Razor blades</li><li><span class="dot" style="background:#ff2d55"></span>Loofah / bath sponge</li><li><span class="dot" style="background:#a2845e"></span>Hairbrush</li><li><span class="dot" style="background:#007aff"></span>Fridge water filter</li><li><span class="dot" style="background:#30b0c7"></span>Water pitcher filter</li><li><span class="dot" style="background:#ffcc00"></span>Kitchen sponge</li><li><span class="dot" style="background:#a2845e"></span>Coffee machine descaling</li><li><span class="dot" style="background:#ff9500"></span>Range hood filter</li><li><span class="dot" style="background:#5856d6"></span>Dishwasher filter clean</li><li><span class="dot" style="background:#8e8e93"></span>Wiper blades</li><li><span class="dot" style="background:#34c759"></span>Cabin air filter</li><li><span class="dot" style="background:#ff9500"></span>Engine oil</li><li><span class="dot" style="background:#8e8e93"></span>Tires</li><li><span class="dot" style="background:#34c759"></span>Car battery</li><li><span class="dot" style="background:#ff9500"></span>Motorcycle oil change</li><li><span class="dot" style="background:#8e8e93"></span>Motorcycle chain lube</li><li><span class="dot" style="background:#30b0c7"></span>Motorcycle air filter</li><li><span class="dot" style="background:#ff3b30"></span>Motorcycle brake pads check</li><li><span class="dot" style="background:#5856d6"></span>Helmet</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Air purifier filter</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Ventilation filter</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Humidifier filter</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Vacuum filter</li><li aria-hidden="true"><span class="dot" style="background:#af52de"></span>Pillows</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Air conditioner filter</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Shower filter</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Shower head descaling</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Shower curtain liner</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Toilet brush</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Bath towels</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Toothbrush</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Electric toothbrush head</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Razor blades</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>Loofah / bath sponge</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Hairbrush</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Fridge water filter</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Water pitcher filter</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>Kitchen sponge</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Coffee machine descaling</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>Range hood filter</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Dishwasher filter clean</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Wiper blades</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Cabin air filter</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>Engine oil</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Tires</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Car battery</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>Motorcycle oil change</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Motorcycle chain lube</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Motorcycle air filter</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Motorcycle brake pads check</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Helmet</li></ul>
+      <ul class="marquee-row reverse"><li><span class="dot" style="background:#34c759"></span>Bike chain lube</li><li><span class="dot" style="background:#8e8e93"></span>Bike chain</li><li><span class="dot" style="background:#ff3b30"></span>Bike brake pads</li><li><span class="dot" style="background:#a2845e"></span>Bike tires</li><li><span class="dot" style="background:#007aff"></span>Contact lenses</li><li><span class="dot" style="background:#34c759"></span>Running shoes</li><li><span class="dot" style="background:#ff3b30"></span>Fire extinguisher check</li><li><span class="dot" style="background:#ff3b30"></span>Smoke detector battery</li><li><span class="dot" style="background:#8e8e93"></span>Smoke detector</li><li><span class="dot" style="background:#ff9500"></span>Carbon monoxide detector</li><li><span class="dot" style="background:#ff3b30"></span>First-aid kit check</li><li><span class="dot" style="background:#ffcc00"></span>Flashlight batteries</li><li><span class="dot" style="background:#007aff"></span>Pool filter clean</li><li><span class="dot" style="background:#34c759"></span>Mower blade sharpening</li><li><span class="dot" style="background:#30b0c7"></span>Sprinkler check</li><li><span class="dot" style="background:#007aff"></span>Water houseplants</li><li><span class="dot" style="background:#34c759"></span>Fertilize plants</li><li><span class="dot" style="background:#ff2d55"></span>Rotate houseplants</li><li><span class="dot" style="background:#ff3b30"></span>Pest check</li><li><span class="dot" style="background:#00c7be"></span>Trim herbs</li><li><span class="dot" style="background:#a2845e"></span>Repot plants</li><li><span class="dot" style="background:#ffcc00"></span>Grow light bulb</li><li><span class="dot" style="background:#af52de"></span>Printer ink</li><li><span class="dot" style="background:#8e8e93"></span>Keyboard and mouse clean</li><li><span class="dot" style="background:#5856d6"></span>Earbud tips</li><li><span class="dot" style="background:#007aff"></span>Computer backup check</li><li><span class="dot" style="background:#30b0c7"></span>Pet fountain filter</li><li><span class="dot" style="background:#a2845e"></span>Cat litter (full change)</li><li><span class="dot" style="background:#007aff"></span>Aquarium filter</li><li><span class="dot" style="background:#ff2d55"></span>Pacifier</li><li><span class="dot" style="background:#00c7be"></span>Bottle nipples</li><li><span class="dot" style="background:#8e8e93"></span>Car seat</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Bike chain lube</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Bike chain</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Bike brake pads</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Bike tires</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Contact lenses</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Running shoes</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Fire extinguisher check</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Smoke detector battery</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Smoke detector</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>Carbon monoxide detector</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>First-aid kit check</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>Flashlight batteries</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Pool filter clean</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Mower blade sharpening</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Sprinkler check</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Water houseplants</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Fertilize plants</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>Rotate houseplants</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Pest check</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Trim herbs</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Repot plants</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>Grow light bulb</li><li aria-hidden="true"><span class="dot" style="background:#af52de"></span>Printer ink</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Keyboard and mouse clean</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Earbud tips</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Computer backup check</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Pet fountain filter</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Cat litter (full change)</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Aquarium filter</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>Pacifier</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Bottle nipples</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Car seat</li></ul>
+    </div>
+  </section>
+
+  <section id="overview" class="section spotlight">
+    <div class="wrap">
+      <div class="spot reveal">
+        <div class="spot-text">
+          <p class="eyebrow">New in 1.4</p>
+          <h2>Everything at a glance</h2>
+          <p>On iPad, Mac and iPhone Duo, the Overview shows what's next, what's coming up and how often you replace things on time. Tap Overdue, Due soon or All good to see just those items.</p>
+        </div>
+        <img class="spot-ipad" src="img/ipad-overview.jpg" alt="Renew's Overview on iPad: the next item due, stats and a timeline of what's coming up" loading="lazy" width="1100" height="1467">
+      </div>
+      <div class="spot flip reveal">
+        <div class="spot-text">
+          <p class="eyebrow">New in 1.4</p>
+          <h2>How long did it really last?</h2>
+          <p>Every item has a chart of how long each replacement lasted, next to the interval you planned. Now you know if that filter really needs changing every six months.</p>
+        </div>
+        <img class="spot-mac" src="img/mac-detail.jpg" alt="Renew on Mac showing an item with its lifespan chart and history" loading="lazy" width="1600" height="1000">
+      </div>
     </div>
   </section>
 
   <section id="features" class="section">
     <div class="wrap">
-      <h2 class="section-title">Small app, real peace of mind</h2>
-      <p class="section-lead">Everything you need to keep up with filters, brush heads and blades, and nothing you don't.</p>
+      <h2 class="section-title reveal">Small app, real peace of mind</h2>
+      <p class="section-lead reveal">Everything you need to keep up with filters, brush heads and blades, and nothing you don't.</p>
       <div class="feature-grid">
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
           <h3>Log in one tap</h3>
           <p>Tap or swipe to mark something as replaced today, or pick another date. The countdown restarts from the day you actually replaced it.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
           <h3>Reminders that fit you</h3>
           <p>Choose the reminder time, get an optional heads-up days before something is due, and mark items as replaced or snooze them right from the notification.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 9 9"/></svg>
           <h3>See what's due at a glance</h3>
           <p>A ring for each item shows how much life is left. Overdue and soon-due items are sorted to the top.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
           <h3>History and insights</h3>
           <p>See every past replacement, how long each one lasted, and the average lifespan.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
           <h3>Syncs with iCloud</h3>
           <p>Your items stay in sync through your private iCloud account. Prefer to keep it on one device? Turn sync off.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
           <h3>Private by design</h3>
           <p>No account, no ads, no tracking. Your data stays on your devices and in your own iCloud.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="8" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
           <h3>Widgets</h3>
           <p>See what's due next on your Home Screen, Lock Screen or Mac desktop. Tap an item to open it in Renew. Replaced something? Tap the check to log it without opening the app.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18"/><path d="M6 12h12"/><path d="M10 19h4"/></svg>
           <h3>Categories</h3>
           <p>Sort items into Home, Kitchen, Bathroom, Car, Pets and more, then filter your list with one tap.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 10h18"/><path d="M8 2v4"/><path d="M16 2v4"/><path d="M12 13v5"/><path d="M9.5 15.5h5"/></svg>
           <h3>Calendar and shopping links</h3>
           <p>Add a due date to your calendar, and save a link to where you buy each replacement.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg>
           <h3>Siri and Shortcuts</h3>
           <p>Log a replacement by voice, or ask “What's due next in Renew”. Every action is also ready to use in your own shortcuts.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
           <h3>Spotlight</h3>
           <p>Search for an item from your Home Screen and jump straight to it in Renew.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg>
           <h3>In your language</h3>
           <p>Renew speaks 13 languages, including Arabic and Russian.</p>
@@ -193,38 +259,38 @@
 
   <section class="showcase">
     <div class="wrap showcase-grid">
-      <figure><img src="img/iphone-widget.jpg" alt="Renew's Next due widget on the iPhone Home Screen, listing a fridge water filter, a kitchen sponge and razor blades" loading="lazy" width="660" height="1434"><figcaption>The Next due widget on your Home Screen</figcaption></figure>
-      <figure><img src="img/iphone-detail.jpg" alt="Renew showing an electric toothbrush head with 92 days left" loading="lazy" width="660" height="1434"><figcaption>Every item has its own countdown</figcaption></figure>
-      <figure><img src="img/iphone-add.jpg" alt="Renew's list of ready-made items such as air purifier filter and shower filter" loading="lazy" width="660" height="1434"><figcaption>Over 60 ready-made items to start with</figcaption></figure>
-      <figure><img src="img/iphone-dark.jpg" alt="Renew in dark mode showing a fridge water filter that is 6 days overdue" loading="lazy" width="660" height="1434"><figcaption>Light and dark appearance</figcaption></figure>
+      <figure class="reveal"><img src="img/iphone-widget.jpg" alt="Renew's Next due widget on the iPhone Home Screen, listing a fridge water filter, a kitchen sponge and razor blades" loading="lazy" width="660" height="1434"><figcaption>The Next due widget on your Home Screen</figcaption></figure>
+      <figure class="reveal"><img src="img/iphone-detail.jpg" alt="Renew showing an electric toothbrush head with 92 days left" loading="lazy" width="660" height="1434"><figcaption>Every item has its own countdown</figcaption></figure>
+      <figure class="reveal"><img src="img/iphone-add.jpg" alt="Renew's list of ready-made items such as air purifier filter and shower filter" loading="lazy" width="660" height="1434"><figcaption>Over 60 ready-made items to start with</figcaption></figure>
+      <figure class="reveal"><img src="img/iphone-dark.jpg" alt="Renew in dark mode showing a fridge water filter that is 6 days overdue" loading="lazy" width="660" height="1434"><figcaption>Light and dark appearance</figcaption></figure>
     </div>
   </section>
 
   <section id="devices" class="section">
     <div class="wrap">
-      <h2 class="section-title">One app for every screen</h2>
-      <p class="section-lead">Buy once and use Renew on your iPhone, iPad and Mac. A native app on each, kept in sync by iCloud.</p>
+      <h2 class="section-title reveal">One app for every screen</h2>
+      <p class="section-lead reveal">Buy once and use Renew on your iPhone, iPad and Mac. A native app on each, kept in sync by iCloud.</p>
 
       <div class="device-row">
-        <figure class="device mac">
+        <figure class="device mac reveal">
           <img src="img/mac-dark.jpg" alt="Renew on Mac in dark mode with the list and an item side by side" loading="lazy" width="1600" height="1000">
           <figcaption><strong>Mac</strong>A native Mac app with a sidebar and its own Settings window.</figcaption>
         </figure>
-        <figure class="device ipad">
-          <img src="img/ipad-detail.jpg" alt="Renew on iPad with the list and an item side by side" loading="lazy" width="1100" height="1466">
+        <figure class="device ipad reveal">
+          <img src="img/ipad-detail.jpg" alt="Renew on iPad with the list and an item side by side" loading="lazy" width="1100" height="1467">
           <figcaption><strong>iPad</strong>Your list and the selected item side by side.</figcaption>
         </figure>
       </div>
 
-      <div class="duo">
+      <div class="duo reveal">
         <div class="duo-text">
-          <p class="eyebrow">New</p>
+          <p class="eyebrow">Foldable</p>
           <h3>Made for iPhone Duo</h3>
-          <p>Folded, Renew shows your list on the outer screen. Unfold it and the most urgent item opens right next to the list. Fold it again and you're back to your list.</p>
+          <p>Folded, Renew shows your list on the outer screen. Unfold it and the Overview opens right next to the list. Fold it again and you're back to your list.</p>
         </div>
         <div class="duo-art">
           <figure><img src="img/duo-outer.jpg" alt="Renew on the iPhone Duo outer screen" loading="lazy" width="560" height="815"><figcaption>Folded</figcaption></figure>
-          <figure><img src="img/duo-inner.jpg" alt="Renew on the unfolded iPhone Duo with the list and an item side by side" loading="lazy" width="1200" height="844"><figcaption>Unfolded</figcaption></figure>
+          <figure><img src="img/duo-inner.jpg" alt="Renew on the unfolded iPhone Duo with the list and the Overview side by side" loading="lazy" width="1200" height="844"><figcaption>Unfolded</figcaption></figure>
         </div>
       </div>
     </div>
@@ -275,7 +341,7 @@
   </section>
 
   <section class="section privacy-band">
-    <div class="wrap privacy-inner">
+    <div class="wrap privacy-inner reveal">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/></svg>
       <div>
         <h2>Your data is yours</h2>
@@ -284,10 +350,18 @@
     </div>
   </section>
 
-  <section id="support" class="section">
-    <div class="wrap support-inner">
-      <h2 class="section-title">Questions or ideas?</h2>
-      <p class="section-lead">Read the <a href="support.html">frequently asked questions</a>, or <a href="https://github.com/ehcrea/renew-site/issues">open an issue</a> to report a bug or suggest a feature.</p>
+  <section class="final">
+    <div class="wrap final-inner reveal">
+      <img src="icon.png" alt="" width="96" height="96">
+      <h2>Start with one filter today.</h2>
+      <p>One purchase for iPhone, iPad and Mac. No subscription, no account, no ads.</p>
+      <div class="cta">
+          <a class="store-btn" href="https://apps.apple.com/app/id6824169435" aria-label="Download on the App Store">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.6 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.3-.88-2.28-3.52zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.93.58-2.55 1.31-.56.64-1.05 1.68-.92 2.67.97.08 1.96-.49 2.57-1.22z"/></svg>
+            <span><small>Download on the</small>App Store</span>
+          </a>
+      </div>
+      <p class="support-line">Read the <a href="support.html">frequently asked questions</a>, or <a href="https://github.com/ehcrea/renew-site/issues">open an issue</a> to report a bug or suggest a feature.</p>
     </div>
   </section>
 </main>
@@ -315,6 +389,66 @@
       try { localStorage.setItem('renew-lang', a.dataset.lang); } catch (e) {}
     });
   });
+
+  (function () {
+    var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var io = 'IntersectionObserver' in window;
+
+    // Fade sections in as they scroll into view.
+    var items = document.querySelectorAll('.reveal');
+    if (calm || !io) {
+      items.forEach(function (el) { el.classList.add('in'); });
+    } else {
+      document.documentElement.classList.add('js-reveal');
+      var seen = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); }
+        });
+      }, { rootMargin: '0px 0px -8% 0px' });
+      items.forEach(function (el) { seen.observe(el); });
+    }
+
+    // The hero ring: life runs out, the item is replaced, the ring fills up again.
+    var card = document.querySelector('.ring-card');
+    if (card && !calm) {
+      var fill = card.querySelector('.ring-fill'), num = card.querySelector('.ring-num b');
+      var FULL = 182, t0 = null;
+      var color = function (f) { return f > 0.3 ? 'var(--ok)' : f > 0.1 ? 'var(--soon)' : 'var(--late)'; };
+      var frame = function (now) {
+        if (t0 === null) t0 = now;
+        var t = ((now - t0) / 1000) % 7, f;
+        if (t < 4.2) { f = 1 - t / 4.2; card.classList.remove('done'); }
+        else if (t < 5.2) { f = 0; card.classList.add('done'); }
+        else { var k = Math.min(1, (t - 5.2) / 0.9); f = 1 - Math.pow(1 - k, 3); }
+        fill.style.strokeDashoffset = (100 - f * 100).toFixed(2);
+        fill.style.stroke = color(f);
+        num.textContent = Math.round(f * FULL);
+        requestAnimationFrame(frame);
+      };
+      requestAnimationFrame(frame);
+    }
+
+    // The preview video plays (muted) while it's on screen.
+    var video = document.getElementById('preview');
+    if (video) {
+      if (io && !calm) {
+        new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { video.play().catch(function () {}); } else { video.pause(); }
+          });
+        }, { threshold: 0.35 }).observe(video);
+      } else {
+        video.controls = true;
+      }
+      var sound = document.querySelector('.sound');
+      sound.addEventListener('click', function () {
+        video.muted = !video.muted;
+        if (!video.muted) video.play().catch(function () {});
+        sound.setAttribute('aria-pressed', String(!video.muted));
+        sound.setAttribute('aria-label', video.muted ? sound.dataset.on : sound.dataset.off);
+      });
+    }
+  })();
 </script>
 </body>
 </html>
