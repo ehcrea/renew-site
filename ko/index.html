@@ -80,7 +80,7 @@
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-text">
-        <p class="eyebrow">iPhone, iPad, Mac용</p>
+        <a class="badge" href="#overview"><span class="badge-dot"></span>1.4 새 기능: 개요<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
         <h1>이제 필터 교체를 잊지 마세요.</h1>
         <p class="lead">Renew는 정수기 필터, 전동칫솔모, 면도날처럼 닳는 물건의 교체 시기를 알려 주고, 교체할 때마다 기록을 남깁니다.</p>
         <div class="cta">
@@ -92,8 +92,19 @@
         </div>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <img class="art-mac" src="../img/ko/mac-detail.jpg" alt="" width="1600" height="1000">
+        <img class="art-mac" src="../img/ko/mac-overview.jpg" alt="" width="1600" height="1000">
         <img class="art-phone" src="../img/ko/iphone-home.jpg" alt="" width="660" height="1434">
+        <div class="ring-card">
+          <svg class="ring" viewBox="0 0 120 120">
+            <circle class="ring-track" cx="60" cy="60" r="50"/>
+            <circle class="ring-fill" cx="60" cy="60" r="50" pathLength="100"/>
+          </svg>
+          <div class="ring-num"><b>92</b><small>일 남음</small></div>
+          <div class="ring-label">
+            <strong>냉장고 정수 필터</strong>
+            <span class="ring-done"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>오늘 교체함</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -101,74 +112,129 @@
   <section class="steps">
     <div class="wrap">
       <ol class="step-list">
-        <li><span class="num">1</span><h3>닳는 물건 추가</h3><p>일반적인 교체 주기가 설정된 60가지 이상의 템플릿 중에서 고르거나 직접 만드세요.</p></li>
-        <li><span class="num">2</span><h3>알림 받기</h3><p>교체일에 원하는 시간에 알림이 옵니다.</p></li>
-        <li><span class="num">3</span><h3>탭 한 번으로 기록</h3><p>교체 완료로 표시하면 그날부터 카운트다운이 다시 시작됩니다.</p></li>
+        <li class="reveal"><span class="num">1</span><h3>닳는 물건 추가</h3><p>일반적인 교체 주기가 설정된 60가지 이상의 템플릿 중에서 고르거나 직접 만드세요.</p></li>
+        <li class="reveal"><span class="num">2</span><h3>알림 받기</h3><p>교체일에 원하는 시간에 알림이 옵니다.</p></li>
+        <li class="reveal"><span class="num">3</span><h3>탭 한 번으로 기록</h3><p>교체 완료로 표시하면 그날부터 카운트다운이 다시 시작됩니다.</p></li>
       </ol>
+    </div>
+  </section>
+
+  <section id="video" class="section video-section">
+    <div class="wrap video-inner">
+      <div class="video-frame reveal">
+        <video id="preview" src="../media/renew-preview.mp4" poster="../media/renew-preview-poster.jpg" muted loop playsinline preload="none" width="444" height="960"></video>
+        <button class="sound" type="button" data-on="소리 켜기" data-off="소리 끄기" aria-label="소리 켜기" aria-pressed="false">
+          <svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/></svg>
+          <svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>
+        </button>
+      </div>
+      <div class="video-text reveal">
+        <p class="eyebrow">직접 확인하세요</p>
+        <h2>18초 만에 보는 Renew</h2>
+        <ul class="ticks">
+          <li>쓸어넘겨 교체 기록</li>
+          <li>링이 다시 차오르는 모습</li>
+          <li>교체일을 캘린더에 추가</li>
+          <li>60개 이상의 기본 항목으로 시작</li>
+        </ul>
+        <p class="muted">데모 모드의 앱에서 직접 녹화했습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="track">
+    <div class="wrap">
+      <h2 class="section-title reveal">무엇을 관리하시겠어요?</h2>
+      <p class="section-lead reveal">정수 필터부터 와이퍼까지, 일반적인 교체 주기가 설정된 60개 이상의 기본 항목. 직접 만들 수도 있습니다.</p>
+    </div>
+    <div class="marquee" aria-label="무엇을 관리하시겠어요?">
+      <ul class="marquee-row"><li><span class="dot" style="background:#30b0c7"></span>공기청정기 필터</li><li><span class="dot" style="background:#007aff"></span>환기 필터</li><li><span class="dot" style="background:#00c7be"></span>가습기 필터</li><li><span class="dot" style="background:#5856d6"></span>청소기 필터</li><li><span class="dot" style="background:#af52de"></span>베개</li><li><span class="dot" style="background:#30b0c7"></span>에어컨 필터</li><li><span class="dot" style="background:#007aff"></span>샤워기 필터</li><li><span class="dot" style="background:#30b0c7"></span>샤워기 헤드 석회 제거</li><li><span class="dot" style="background:#00c7be"></span>샤워 커튼</li><li><span class="dot" style="background:#8e8e93"></span>변기 솔</li><li><span class="dot" style="background:#5856d6"></span>목욕 수건</li><li><span class="dot" style="background:#007aff"></span>칫솔</li><li><span class="dot" style="background:#00c7be"></span>전동칫솔 칫솔모</li><li><span class="dot" style="background:#8e8e93"></span>면도날</li><li><span class="dot" style="background:#ff2d55"></span>샤워 타월 / 목욕 스펀지</li><li><span class="dot" style="background:#a2845e"></span>헤어브러시</li><li><span class="dot" style="background:#007aff"></span>냉장고 정수 필터</li><li><span class="dot" style="background:#30b0c7"></span>정수기 물병 필터</li><li><span class="dot" style="background:#ffcc00"></span>주방 수세미</li><li><span class="dot" style="background:#a2845e"></span>커피 머신 석회 제거</li><li><span class="dot" style="background:#ff9500"></span>주방 후드 필터</li><li><span class="dot" style="background:#5856d6"></span>식기세척기 필터 청소</li><li><span class="dot" style="background:#8e8e93"></span>와이퍼 블레이드</li><li><span class="dot" style="background:#34c759"></span>에어컨 필터 (차량)</li><li><span class="dot" style="background:#ff9500"></span>엔진 오일</li><li><span class="dot" style="background:#8e8e93"></span>타이어</li><li><span class="dot" style="background:#34c759"></span>자동차 배터리</li><li><span class="dot" style="background:#ff9500"></span>오토바이 오일 교환</li><li><span class="dot" style="background:#8e8e93"></span>오토바이 체인 윤활</li><li><span class="dot" style="background:#30b0c7"></span>오토바이 에어 필터</li><li><span class="dot" style="background:#ff3b30"></span>오토바이 브레이크 패드 점검</li><li><span class="dot" style="background:#5856d6"></span>헬멧</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>공기청정기 필터</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>환기 필터</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>가습기 필터</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>청소기 필터</li><li aria-hidden="true"><span class="dot" style="background:#af52de"></span>베개</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>에어컨 필터</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>샤워기 필터</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>샤워기 헤드 석회 제거</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>샤워 커튼</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>변기 솔</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>목욕 수건</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>칫솔</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>전동칫솔 칫솔모</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>면도날</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>샤워 타월 / 목욕 스펀지</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>헤어브러시</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>냉장고 정수 필터</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>정수기 물병 필터</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>주방 수세미</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>커피 머신 석회 제거</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>주방 후드 필터</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>식기세척기 필터 청소</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>와이퍼 블레이드</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>에어컨 필터 (차량)</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>엔진 오일</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>타이어</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>자동차 배터리</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>오토바이 오일 교환</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>오토바이 체인 윤활</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>오토바이 에어 필터</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>오토바이 브레이크 패드 점검</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>헬멧</li></ul>
+      <ul class="marquee-row reverse"><li><span class="dot" style="background:#34c759"></span>자전거 체인 윤활</li><li><span class="dot" style="background:#8e8e93"></span>자전거 체인</li><li><span class="dot" style="background:#ff3b30"></span>자전거 브레이크 패드</li><li><span class="dot" style="background:#a2845e"></span>자전거 타이어</li><li><span class="dot" style="background:#007aff"></span>콘택트렌즈</li><li><span class="dot" style="background:#34c759"></span>러닝화</li><li><span class="dot" style="background:#ff3b30"></span>소화기 점검</li><li><span class="dot" style="background:#ff3b30"></span>화재경보기 배터리</li><li><span class="dot" style="background:#8e8e93"></span>연기 감지기</li><li><span class="dot" style="background:#ff9500"></span>일산화탄소 감지기</li><li><span class="dot" style="background:#ff3b30"></span>구급상자 점검</li><li><span class="dot" style="background:#ffcc00"></span>손전등 배터리</li><li><span class="dot" style="background:#007aff"></span>수영장 필터 청소</li><li><span class="dot" style="background:#34c759"></span>잔디깎이 날 연마</li><li><span class="dot" style="background:#30b0c7"></span>스프링클러 점검</li><li><span class="dot" style="background:#007aff"></span>실내 식물 물주기</li><li><span class="dot" style="background:#34c759"></span>식물 비료 주기</li><li><span class="dot" style="background:#ff2d55"></span>실내 식물 돌려주기</li><li><span class="dot" style="background:#ff3b30"></span>해충 확인</li><li><span class="dot" style="background:#00c7be"></span>허브 다듬기</li><li><span class="dot" style="background:#a2845e"></span>분갈이</li><li><span class="dot" style="background:#ffcc00"></span>식물 성장 조명</li><li><span class="dot" style="background:#af52de"></span>프린터 잉크</li><li><span class="dot" style="background:#8e8e93"></span>키보드 및 마우스 청소</li><li><span class="dot" style="background:#5856d6"></span>이어팁</li><li><span class="dot" style="background:#007aff"></span>컴퓨터 백업 확인</li><li><span class="dot" style="background:#30b0c7"></span>반려동물 급수기 필터</li><li><span class="dot" style="background:#a2845e"></span>고양이 모래 (전체 교체)</li><li><span class="dot" style="background:#007aff"></span>어항 필터</li><li><span class="dot" style="background:#ff2d55"></span>공갈젖꼭지</li><li><span class="dot" style="background:#00c7be"></span>젖병 젖꼭지</li><li><span class="dot" style="background:#8e8e93"></span>카시트</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>자전거 체인 윤활</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>자전거 체인</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>자전거 브레이크 패드</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>자전거 타이어</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>콘택트렌즈</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>러닝화</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>소화기 점검</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>화재경보기 배터리</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>연기 감지기</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>일산화탄소 감지기</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>구급상자 점검</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>손전등 배터리</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>수영장 필터 청소</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>잔디깎이 날 연마</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>스프링클러 점검</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>실내 식물 물주기</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>식물 비료 주기</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>실내 식물 돌려주기</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>해충 확인</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>허브 다듬기</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>분갈이</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>식물 성장 조명</li><li aria-hidden="true"><span class="dot" style="background:#af52de"></span>프린터 잉크</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>키보드 및 마우스 청소</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>이어팁</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>컴퓨터 백업 확인</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>반려동물 급수기 필터</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>고양이 모래 (전체 교체)</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>어항 필터</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>공갈젖꼭지</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>젖병 젖꼭지</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>카시트</li></ul>
+    </div>
+  </section>
+
+  <section id="overview" class="section spotlight">
+    <div class="wrap">
+      <div class="spot reveal">
+        <div class="spot-text">
+          <p class="eyebrow">1.4 새 기능</p>
+          <h2>모든 것을 한눈에</h2>
+          <p>iPad, Mac, iPhone Duo의 개요 화면에서 다음 교체 항목, 다가오는 일정, 제때 교체한 비율을 확인하세요. 지남, 곧 교체, 양호를 탭하면 해당 항목만 볼 수 있습니다.</p>
+        </div>
+        <img class="spot-ipad" src="../img/ko/ipad-overview.jpg" alt="iPad의 Renew 개요: 다음 항목, 통계, 다가오는 일정" loading="lazy" width="1100" height="1467">
+      </div>
+      <div class="spot flip reveal">
+        <div class="spot-text">
+          <p class="eyebrow">1.4 새 기능</p>
+          <h2>실제로 얼마나 오래 썼을까?</h2>
+          <p>모든 항목에 교체할 때마다 실제로 얼마나 썼는지를 계획한 주기와 나란히 보여 주는 차트가 있습니다. 그 필터를 정말 6개월마다 바꿔야 하는지 알 수 있죠.</p>
+        </div>
+        <img class="spot-mac" src="../img/ko/mac-detail.jpg" alt="Mac의 Renew에서 사용 기간 차트와 기록이 있는 항목" loading="lazy" width="1600" height="1000">
+      </div>
     </div>
   </section>
 
   <section id="features" class="section">
     <div class="wrap">
-      <h2 class="section-title">작은 앱, 큰 안심</h2>
-      <p class="section-lead">필터, 칫솔모, 면도날을 관리하는 데 필요한 것만 담았습니다.</p>
+      <h2 class="section-title reveal">작은 앱, 큰 안심</h2>
+      <p class="section-lead reveal">필터, 칫솔모, 면도날을 관리하는 데 필요한 것만 담았습니다.</p>
       <div class="feature-grid">
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
           <h3>탭 한 번으로 기록</h3>
           <p>탭하거나 스와이프해서 오늘 교체했다고 기록하거나 다른 날짜를 선택하세요. 카운트다운은 실제로 교체한 날부터 다시 시작합니다.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
           <h3>나에게 맞는 알림</h3>
           <p>알림 시간을 정하고, 원하면 교체일 며칠 전에 미리 알림을 받으세요. 알림에서 바로 교체 완료로 표시하거나 미룰 수 있습니다.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 9 9"/></svg>
           <h3>한눈에 확인</h3>
           <p>항목마다 표시되는 링으로 남은 사용 기간을 확인하세요. 기한이 지났거나 곧 교체할 항목이 맨 위에 표시됩니다.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
           <h3>기록과 통계</h3>
           <p>지난 교체 내역, 각각의 사용 기간, 평균 사용 기간을 확인하세요.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
           <h3>iCloud 동기화</h3>
           <p>항목은 개인 iCloud 계정으로 동기화됩니다. 한 기기에서만 쓰고 싶다면 동기화를 끄세요.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
           <h3>개인정보 보호</h3>
           <p>계정 없음, 광고 없음, 추적 없음. 데이터는 내 기기와 내 iCloud에만 저장됩니다.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="8" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
           <h3>위젯</h3>
           <p>다음에 교체할 항목을 홈 화면, 잠금 화면 또는 Mac 데스크탑에서 확인하세요. 항목을 탭하면 Renew에서 열립니다. 교체했나요? 체크를 탭하면 앱을 열지 않고 기록됩니다.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18"/><path d="M6 12h12"/><path d="M10 19h4"/></svg>
           <h3>카테고리</h3>
           <p>집, 주방, 욕실, 자동차, 반려동물 등으로 분류하고 한 번의 탭으로 목록을 필터링하세요.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 10h18"/><path d="M8 2v4"/><path d="M16 2v4"/><path d="M12 13v5"/><path d="M9.5 15.5h5"/></svg>
           <h3>캘린더와 구매 링크</h3>
           <p>교체일을 캘린더에 추가하고, 교체품을 사는 곳의 링크를 저장하세요.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg>
           <h3>Siri와 단축어</h3>
           <p>음성으로 교체를 기록하거나 "Renew에서 다음 교체는 뭐야"라고 물어보세요. 모든 동작은 나만의 단축어에서도 사용할 수 있습니다.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
           <h3>Spotlight</h3>
           <p>홈 화면에서 항목을 검색하고 Renew에서 바로 열 수 있습니다.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg>
           <h3>나의 언어로</h3>
           <p>Renew는 아랍어와 러시아어를 포함해 13개 언어를 지원합니다.</p>
@@ -179,38 +245,38 @@
 
   <section class="showcase">
     <div class="wrap showcase-grid">
-      <figure><img src="../img/ko/iphone-widget.jpg" alt="iPhone 홈 화면에 있는 Renew의 다음 교체 위젯. 냉장고 정수 필터, 주방 스펀지, 면도날이 표시되어 있습니다" loading="lazy" width="660" height="1434"><figcaption>홈 화면의 다음 교체 위젯</figcaption></figure>
-      <figure><img src="../img/ko/iphone-detail.jpg" alt="92일 남은 전동칫솔모를 보여 주는 Renew" loading="lazy" width="660" height="1434"><figcaption>항목마다 자체 카운트다운</figcaption></figure>
-      <figure><img src="../img/ko/iphone-add.jpg" alt="공기청정기 필터, 샤워 필터 등 Renew의 템플릿 목록" loading="lazy" width="660" height="1434"><figcaption>바로 쓸 수 있는 60가지 이상의 템플릿</figcaption></figure>
-      <figure><img src="../img/ko/iphone-dark.jpg" alt="다크 모드의 Renew, 6일 지난 냉장고 정수 필터" loading="lazy" width="660" height="1434"><figcaption>라이트 및 다크 모드</figcaption></figure>
+      <figure class="reveal"><img src="../img/ko/iphone-widget.jpg" alt="iPhone 홈 화면에 있는 Renew의 다음 교체 위젯. 냉장고 정수 필터, 주방 스펀지, 면도날이 표시되어 있습니다" loading="lazy" width="660" height="1434"><figcaption>홈 화면의 다음 교체 위젯</figcaption></figure>
+      <figure class="reveal"><img src="../img/ko/iphone-detail.jpg" alt="92일 남은 전동칫솔모를 보여 주는 Renew" loading="lazy" width="660" height="1434"><figcaption>항목마다 자체 카운트다운</figcaption></figure>
+      <figure class="reveal"><img src="../img/ko/iphone-add.jpg" alt="공기청정기 필터, 샤워 필터 등 Renew의 템플릿 목록" loading="lazy" width="660" height="1434"><figcaption>바로 쓸 수 있는 60가지 이상의 템플릿</figcaption></figure>
+      <figure class="reveal"><img src="../img/ko/iphone-dark.jpg" alt="다크 모드의 Renew, 6일 지난 냉장고 정수 필터" loading="lazy" width="660" height="1434"><figcaption>라이트 및 다크 모드</figcaption></figure>
     </div>
   </section>
 
   <section id="devices" class="section">
     <div class="wrap">
-      <h2 class="section-title">모든 화면에서 하나의 앱</h2>
-      <p class="section-lead">한 번 구입으로 iPhone, iPad, Mac에서 Renew를 사용하세요. 각 기기에서 네이티브 앱으로 동작하며 iCloud로 동기화됩니다.</p>
+      <h2 class="section-title reveal">모든 화면에서 하나의 앱</h2>
+      <p class="section-lead reveal">한 번 구입으로 iPhone, iPad, Mac에서 Renew를 사용하세요. 각 기기에서 네이티브 앱으로 동작하며 iCloud로 동기화됩니다.</p>
 
       <div class="device-row">
-        <figure class="device mac">
+        <figure class="device mac reveal">
           <img src="../img/ko/mac-dark.jpg" alt="다크 모드 Mac에서 목록과 항목을 나란히 보여 주는 Renew" loading="lazy" width="1600" height="1000">
           <figcaption><strong>Mac</strong>사이드바와 전용 설정 창을 갖춘 네이티브 Mac 앱.</figcaption>
         </figure>
-        <figure class="device ipad">
-          <img src="../img/ko/ipad-detail.jpg" alt="iPad에서 목록과 항목을 나란히 보여 주는 Renew" loading="lazy" width="1100" height="1466">
+        <figure class="device ipad reveal">
+          <img src="../img/ko/ipad-detail.jpg" alt="iPad에서 목록과 항목을 나란히 보여 주는 Renew" loading="lazy" width="1100" height="1467">
           <figcaption><strong>iPad</strong>목록과 선택한 항목을 나란히.</figcaption>
         </figure>
       </div>
 
-      <div class="duo">
+      <div class="duo reveal">
         <div class="duo-text">
-          <p class="eyebrow">새로운 기능</p>
+          <p class="eyebrow">폴더블</p>
           <h3>iPhone Duo에 최적화</h3>
-          <p>접었을 때는 바깥 화면에 목록을 보여 줍니다. 펼치면 가장 급한 항목이 목록 바로 옆에 열립니다. 다시 접으면 목록으로 돌아갑니다.</p>
+          <p>접으면 바깥 화면에 목록이 표시됩니다. 펼치면 목록 바로 옆에 개요가 열립니다. 다시 접으면 목록으로 돌아갑니다.</p>
         </div>
         <div class="duo-art">
           <figure><img src="../img/ko/duo-outer.jpg" alt="iPhone Duo 바깥 화면의 Renew" loading="lazy" width="560" height="815"><figcaption>접었을 때</figcaption></figure>
-          <figure><img src="../img/ko/duo-inner.jpg" alt="펼친 iPhone Duo에서 목록과 항목을 나란히 보여 주는 Renew" loading="lazy" width="1200" height="844"><figcaption>펼쳤을 때</figcaption></figure>
+          <figure><img src="../img/ko/duo-inner.jpg" alt="펼친 iPhone Duo의 Renew: 목록과 개요가 나란히 표시" loading="lazy" width="1200" height="844"><figcaption>펼쳤을 때</figcaption></figure>
         </div>
       </div>
     </div>
@@ -261,7 +327,7 @@
   </section>
 
   <section class="section privacy-band">
-    <div class="wrap privacy-inner">
+    <div class="wrap privacy-inner reveal">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/></svg>
       <div>
         <h2>내 데이터는 나의 것</h2>
@@ -270,10 +336,18 @@
     </div>
   </section>
 
-  <section id="support" class="section">
-    <div class="wrap support-inner">
-      <h2 class="section-title">궁금한 점이나 아이디어가 있나요?</h2>
-      <p class="section-lead"><a href="support.html">자주 묻는 질문</a>을 읽거나, <a href="https://github.com/ehcrea/renew-site/issues">이슈를 등록</a>(영어)해 버그를 알리거나 기능을 제안해 주세요.</p>
+  <section class="final">
+    <div class="wrap final-inner reveal">
+      <img src="../icon.png" alt="" width="96" height="96">
+      <h2>오늘 필터 하나로 시작하세요.</h2>
+      <p>iPhone, iPad, Mac 모두 한 번 구입으로. 구독, 계정, 광고 없음.</p>
+      <div class="cta">
+          <a class="store-btn" href="https://apps.apple.com/app/id6824169435" aria-label="App Store에서 다운로드">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.6 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.3-.88-2.28-3.52zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.93.58-2.55 1.31-.56.64-1.05 1.68-.92 2.67.97.08 1.96-.49 2.57-1.22z"/></svg>
+            <span><small>App Store에서</small>다운로드</span>
+          </a>
+      </div>
+      <p class="support-line"><a href="support.html">자주 묻는 질문</a>을 읽거나, <a href="https://github.com/ehcrea/renew-site/issues">이슈를 등록</a>(영어)해 버그를 알리거나 기능을 제안해 주세요.</p>
     </div>
   </section>
 </main>
@@ -301,6 +375,66 @@
       try { localStorage.setItem('renew-lang', a.dataset.lang); } catch (e) {}
     });
   });
+
+  (function () {
+    var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var io = 'IntersectionObserver' in window;
+
+    // Fade sections in as they scroll into view.
+    var items = document.querySelectorAll('.reveal');
+    if (calm || !io) {
+      items.forEach(function (el) { el.classList.add('in'); });
+    } else {
+      document.documentElement.classList.add('js-reveal');
+      var seen = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); }
+        });
+      }, { rootMargin: '0px 0px -8% 0px' });
+      items.forEach(function (el) { seen.observe(el); });
+    }
+
+    // The hero ring: life runs out, the item is replaced, the ring fills up again.
+    var card = document.querySelector('.ring-card');
+    if (card && !calm) {
+      var fill = card.querySelector('.ring-fill'), num = card.querySelector('.ring-num b');
+      var FULL = 182, t0 = null;
+      var color = function (f) { return f > 0.3 ? 'var(--ok)' : f > 0.1 ? 'var(--soon)' : 'var(--late)'; };
+      var frame = function (now) {
+        if (t0 === null) t0 = now;
+        var t = ((now - t0) / 1000) % 7, f;
+        if (t < 4.2) { f = 1 - t / 4.2; card.classList.remove('done'); }
+        else if (t < 5.2) { f = 0; card.classList.add('done'); }
+        else { var k = Math.min(1, (t - 5.2) / 0.9); f = 1 - Math.pow(1 - k, 3); }
+        fill.style.strokeDashoffset = (100 - f * 100).toFixed(2);
+        fill.style.stroke = color(f);
+        num.textContent = Math.round(f * FULL);
+        requestAnimationFrame(frame);
+      };
+      requestAnimationFrame(frame);
+    }
+
+    // The preview video plays (muted) while it's on screen.
+    var video = document.getElementById('preview');
+    if (video) {
+      if (io && !calm) {
+        new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { video.play().catch(function () {}); } else { video.pause(); }
+          });
+        }, { threshold: 0.35 }).observe(video);
+      } else {
+        video.controls = true;
+      }
+      var sound = document.querySelector('.sound');
+      sound.addEventListener('click', function () {
+        video.muted = !video.muted;
+        if (!video.muted) video.play().catch(function () {});
+        sound.setAttribute('aria-pressed', String(!video.muted));
+        sound.setAttribute('aria-label', video.muted ? sound.dataset.on : sound.dataset.off);
+      });
+    }
+  })();
 </script>
 </body>
 </html>

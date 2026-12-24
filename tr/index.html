@@ -80,7 +80,7 @@
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-text">
-        <p class="eyebrow">iPhone, iPad ve Mac için</p>
+        <a class="badge" href="#overview"><span class="badge-dot"></span>1.4'te yeni: Genel bakış<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
         <h1>Filtre değiştirmeyi bir daha asla unutmayın.</h1>
         <p class="lead">Renew; su filtreleri, diş fırçası başlıkları ve tıraş bıçakları gibi eskiyen şeyleri değiştirme zamanı geldiğinde size hatırlatır ve her değişimin geçmişini tutar.</p>
         <div class="cta">
@@ -92,8 +92,19 @@
         </div>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <img class="art-mac" src="../img/tr/mac-detail.jpg" alt="" width="1600" height="1000">
+        <img class="art-mac" src="../img/tr/mac-overview.jpg" alt="" width="1600" height="1000">
         <img class="art-phone" src="../img/tr/iphone-home.jpg" alt="" width="660" height="1434">
+        <div class="ring-card">
+          <svg class="ring" viewBox="0 0 120 120">
+            <circle class="ring-track" cx="60" cy="60" r="50"/>
+            <circle class="ring-fill" cx="60" cy="60" r="50" pathLength="100"/>
+          </svg>
+          <div class="ring-num"><b>92</b><small>gün kaldı</small></div>
+          <div class="ring-label">
+            <strong>Buzdolabı su filtresi</strong>
+            <span class="ring-done"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Bugün değiştirildi</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -101,74 +112,129 @@
   <section class="steps">
     <div class="wrap">
       <ol class="step-list">
-        <li><span class="num">1</span><h3>Eskiyenleri ekleyin</h3><p>Tipik değiştirme aralıklarına sahip 60'tan fazla hazır öğeden seçin veya kendinizinkini oluşturun.</p></li>
-        <li><span class="num">2</span><h3>Hatırlatma alın</h3><p>Değiştirme gününde, seçtiğiniz saatte bir bildirim gelir.</p></li>
-        <li><span class="num">3</span><h3>Tek dokunuşla kaydedin</h3><p>Değiştirildi olarak işaretleyin, geri sayım o günden yeniden başlasın.</p></li>
+        <li class="reveal"><span class="num">1</span><h3>Eskiyenleri ekleyin</h3><p>Tipik değiştirme aralıklarına sahip 60'tan fazla hazır öğeden seçin veya kendinizinkini oluşturun.</p></li>
+        <li class="reveal"><span class="num">2</span><h3>Hatırlatma alın</h3><p>Değiştirme gününde, seçtiğiniz saatte bir bildirim gelir.</p></li>
+        <li class="reveal"><span class="num">3</span><h3>Tek dokunuşla kaydedin</h3><p>Değiştirildi olarak işaretleyin, geri sayım o günden yeniden başlasın.</p></li>
       </ol>
+    </div>
+  </section>
+
+  <section id="video" class="section video-section">
+    <div class="wrap video-inner">
+      <div class="video-frame reveal">
+        <video id="preview" src="../media/renew-preview.mp4" poster="../media/renew-preview-poster.jpg" muted loop playsinline preload="none" width="444" height="960"></video>
+        <button class="sound" type="button" data-on="Sesi aç" data-off="Sesi kapat" aria-label="Sesi aç" aria-pressed="false">
+          <svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/></svg>
+          <svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>
+        </button>
+      </div>
+      <div class="video-text reveal">
+        <p class="eyebrow">Nasıl çalıştığını görün</p>
+        <h2>18 saniyede Renew</h2>
+        <ul class="ticks">
+          <li>Değişimi kaydırarak işaretleyin</li>
+          <li>Halkanın yeniden dolmasını izleyin</li>
+          <li>Son tarihi takviminize ekleyin</li>
+          <li>60'tan fazla hazır öğeyle başlayın</li>
+        </ul>
+        <p class="muted">Uygulamanın kendisinde, demo modunda kaydedildi.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="track">
+    <div class="wrap">
+      <h2 class="section-title reveal">Neleri takip edeceksiniz?</h2>
+      <p class="section-lead reveal">Su filtrelerinden silecek lastiklerine kadar, olağan aralıklarıyla 60'tan fazla hazır öğe. Ya da kendinizinkini oluşturun.</p>
+    </div>
+    <div class="marquee" aria-label="Neleri takip edeceksiniz?">
+      <ul class="marquee-row"><li><span class="dot" style="background:#30b0c7"></span>Hava temizleyici filtresi</li><li><span class="dot" style="background:#007aff"></span>Havalandırma filtresi</li><li><span class="dot" style="background:#00c7be"></span>Nemlendirici filtresi</li><li><span class="dot" style="background:#5856d6"></span>Süpürge filtresi</li><li><span class="dot" style="background:#af52de"></span>Yastıklar</li><li><span class="dot" style="background:#30b0c7"></span>Klima filtresi</li><li><span class="dot" style="background:#007aff"></span>Duş filtresi</li><li><span class="dot" style="background:#30b0c7"></span>Duş başlığı kireç temizliği</li><li><span class="dot" style="background:#00c7be"></span>Duş perdesi</li><li><span class="dot" style="background:#8e8e93"></span>Tuvalet fırçası</li><li><span class="dot" style="background:#5856d6"></span>Banyo havluları</li><li><span class="dot" style="background:#007aff"></span>Diş fırçası</li><li><span class="dot" style="background:#00c7be"></span>Elektrikli diş fırçası başlığı</li><li><span class="dot" style="background:#8e8e93"></span>Tıraş bıçakları</li><li><span class="dot" style="background:#ff2d55"></span>Kese / banyo süngeri</li><li><span class="dot" style="background:#a2845e"></span>Saç fırçası</li><li><span class="dot" style="background:#007aff"></span>Buzdolabı su filtresi</li><li><span class="dot" style="background:#30b0c7"></span>Su arıtma sürahisi filtresi</li><li><span class="dot" style="background:#ffcc00"></span>Bulaşık süngeri</li><li><span class="dot" style="background:#a2845e"></span>Kahve makinesi kireç temizliği</li><li><span class="dot" style="background:#ff9500"></span>Davlumbaz filtresi</li><li><span class="dot" style="background:#5856d6"></span>Bulaşık makinesi filtre temizliği</li><li><span class="dot" style="background:#8e8e93"></span>Silecek lastikleri</li><li><span class="dot" style="background:#34c759"></span>Polen filtresi</li><li><span class="dot" style="background:#ff9500"></span>Motor yağı</li><li><span class="dot" style="background:#8e8e93"></span>Lastikler</li><li><span class="dot" style="background:#34c759"></span>Akü</li><li><span class="dot" style="background:#ff9500"></span>Motosiklet yağ değişimi</li><li><span class="dot" style="background:#8e8e93"></span>Motosiklet zincir yağlama</li><li><span class="dot" style="background:#30b0c7"></span>Motosiklet hava filtresi</li><li><span class="dot" style="background:#ff3b30"></span>Motosiklet fren balatası kontrolü</li><li><span class="dot" style="background:#5856d6"></span>Kask</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Hava temizleyici filtresi</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Havalandırma filtresi</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Nemlendirici filtresi</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Süpürge filtresi</li><li aria-hidden="true"><span class="dot" style="background:#af52de"></span>Yastıklar</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Klima filtresi</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Duş filtresi</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Duş başlığı kireç temizliği</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Duş perdesi</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Tuvalet fırçası</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Banyo havluları</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Diş fırçası</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Elektrikli diş fırçası başlığı</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Tıraş bıçakları</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>Kese / banyo süngeri</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Saç fırçası</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Buzdolabı su filtresi</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Su arıtma sürahisi filtresi</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>Bulaşık süngeri</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Kahve makinesi kireç temizliği</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>Davlumbaz filtresi</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Bulaşık makinesi filtre temizliği</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Silecek lastikleri</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Polen filtresi</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>Motor yağı</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Lastikler</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Akü</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>Motosiklet yağ değişimi</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Motosiklet zincir yağlama</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Motosiklet hava filtresi</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Motosiklet fren balatası kontrolü</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Kask</li></ul>
+      <ul class="marquee-row reverse"><li><span class="dot" style="background:#34c759"></span>Bisiklet zincir yağlama</li><li><span class="dot" style="background:#8e8e93"></span>Bisiklet zinciri</li><li><span class="dot" style="background:#ff3b30"></span>Bisiklet fren balataları</li><li><span class="dot" style="background:#a2845e"></span>Bisiklet lastikleri</li><li><span class="dot" style="background:#007aff"></span>Kontakt lensler</li><li><span class="dot" style="background:#34c759"></span>Koşu ayakkabıları</li><li><span class="dot" style="background:#ff3b30"></span>Yangın söndürücü kontrolü</li><li><span class="dot" style="background:#ff3b30"></span>Duman dedektörü pili</li><li><span class="dot" style="background:#8e8e93"></span>Duman dedektörü</li><li><span class="dot" style="background:#ff9500"></span>Karbonmonoksit dedektörü</li><li><span class="dot" style="background:#ff3b30"></span>İlk yardım çantası kontrolü</li><li><span class="dot" style="background:#ffcc00"></span>El feneri pilleri</li><li><span class="dot" style="background:#007aff"></span>Havuz filtresi temizliği</li><li><span class="dot" style="background:#34c759"></span>Çim biçme bıçağı bileme</li><li><span class="dot" style="background:#30b0c7"></span>Fıskiye kontrolü</li><li><span class="dot" style="background:#007aff"></span>Saksı bitkilerini sulama</li><li><span class="dot" style="background:#34c759"></span>Bitkileri gübreleme</li><li><span class="dot" style="background:#ff2d55"></span>Saksı bitkilerini döndürme</li><li><span class="dot" style="background:#ff3b30"></span>Zararlı kontrolü</li><li><span class="dot" style="background:#00c7be"></span>Otları budama</li><li><span class="dot" style="background:#a2845e"></span>Bitkileri saksı değiştirme</li><li><span class="dot" style="background:#ffcc00"></span>Bitki büyütme lambası</li><li><span class="dot" style="background:#af52de"></span>Yazıcı mürekkebi</li><li><span class="dot" style="background:#8e8e93"></span>Klavye ve fare temizliği</li><li><span class="dot" style="background:#5856d6"></span>Kulaklık uçları</li><li><span class="dot" style="background:#007aff"></span>Bilgisayar yedeği kontrolü</li><li><span class="dot" style="background:#30b0c7"></span>Evcil hayvan su pınarı filtresi</li><li><span class="dot" style="background:#a2845e"></span>Kedi kumu (tam değişim)</li><li><span class="dot" style="background:#007aff"></span>Akvaryum filtresi</li><li><span class="dot" style="background:#ff2d55"></span>Emzik</li><li><span class="dot" style="background:#00c7be"></span>Biberon emzikleri</li><li><span class="dot" style="background:#8e8e93"></span>Oto koltuğu</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Bisiklet zincir yağlama</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Bisiklet zinciri</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Bisiklet fren balataları</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Bisiklet lastikleri</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Kontakt lensler</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Koşu ayakkabıları</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Yangın söndürücü kontrolü</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Duman dedektörü pili</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Duman dedektörü</li><li aria-hidden="true"><span class="dot" style="background:#ff9500"></span>Karbonmonoksit dedektörü</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>İlk yardım çantası kontrolü</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>El feneri pilleri</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Havuz filtresi temizliği</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Çim biçme bıçağı bileme</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Fıskiye kontrolü</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Saksı bitkilerini sulama</li><li aria-hidden="true"><span class="dot" style="background:#34c759"></span>Bitkileri gübreleme</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>Saksı bitkilerini döndürme</li><li aria-hidden="true"><span class="dot" style="background:#ff3b30"></span>Zararlı kontrolü</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Otları budama</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Bitkileri saksı değiştirme</li><li aria-hidden="true"><span class="dot" style="background:#ffcc00"></span>Bitki büyütme lambası</li><li aria-hidden="true"><span class="dot" style="background:#af52de"></span>Yazıcı mürekkebi</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Klavye ve fare temizliği</li><li aria-hidden="true"><span class="dot" style="background:#5856d6"></span>Kulaklık uçları</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Bilgisayar yedeği kontrolü</li><li aria-hidden="true"><span class="dot" style="background:#30b0c7"></span>Evcil hayvan su pınarı filtresi</li><li aria-hidden="true"><span class="dot" style="background:#a2845e"></span>Kedi kumu (tam değişim)</li><li aria-hidden="true"><span class="dot" style="background:#007aff"></span>Akvaryum filtresi</li><li aria-hidden="true"><span class="dot" style="background:#ff2d55"></span>Emzik</li><li aria-hidden="true"><span class="dot" style="background:#00c7be"></span>Biberon emzikleri</li><li aria-hidden="true"><span class="dot" style="background:#8e8e93"></span>Oto koltuğu</li></ul>
+    </div>
+  </section>
+
+  <section id="overview" class="section spotlight">
+    <div class="wrap">
+      <div class="spot reveal">
+        <div class="spot-text">
+          <p class="eyebrow">1.4'te yeni</p>
+          <h2>Her şey tek bakışta</h2>
+          <p>iPad, Mac ve iPhone Duo'da Genel bakış sıradakini, yaklaşanları ve ne sıklıkla zamanında değiştirdiğinizi gösterir. Yalnızca o öğeleri görmek için Gecikmiş, Yaklaşan veya Sorun yok'a dokunun.</p>
+        </div>
+        <img class="spot-ipad" src="../img/tr/ipad-overview.jpg" alt="iPad'de Renew'in Genel bakışı: sıradaki öğe, istatistikler ve yaklaşanlar" loading="lazy" width="1100" height="1467">
+      </div>
+      <div class="spot flip reveal">
+        <div class="spot-text">
+          <p class="eyebrow">1.4'te yeni</p>
+          <h2>Gerçekte ne kadar dayandı?</h2>
+          <p>Her öğede, her değişimin ne kadar dayandığını planlanan aralığın yanında gösteren bir grafik var. Artık o filtrenin gerçekten altı ayda bir değişmesi gerekip gerekmediğini bilirsiniz.</p>
+        </div>
+        <img class="spot-mac" src="../img/tr/mac-detail.jpg" alt="Mac'te Renew: kullanım süresi grafiği ve geçmişiyle bir öğe" loading="lazy" width="1600" height="1000">
+      </div>
     </div>
   </section>
 
   <section id="features" class="section">
     <div class="wrap">
-      <h2 class="section-title">Küçük uygulama, büyük rahatlık</h2>
-      <p class="section-lead">Filtreleri, fırça başlıklarını ve bıçakları takip etmek için gereken her şey; gereksiz hiçbir şey yok.</p>
+      <h2 class="section-title reveal">Küçük uygulama, büyük rahatlık</h2>
+      <p class="section-lead reveal">Filtreleri, fırça başlıklarını ve bıçakları takip etmek için gereken her şey; gereksiz hiçbir şey yok.</p>
       <div class="feature-grid">
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
           <h3>Tek dokunuşla kaydedin</h3>
           <p>Bir şeyi bugün değiştirildi olarak işaretlemek için dokunun ya da kaydırın veya başka bir tarih seçin. Geri sayım, gerçekten değiştirdiğiniz günden yeniden başlar.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
           <h3>Size uyan hatırlatmalar</h3>
           <p>Hatırlatma saatini seçin, isterseniz günler öncesinden ön hatırlatma alın; öğeleri doğrudan bildirimden değiştirildi olarak işaretleyin ya da erteleyin.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 9 9"/></svg>
           <h3>Neyin zamanı geldiğini bir bakışta görün</h3>
           <p>Her öğe için bir halka, kalan ömrü gösterir. Gecikmiş ve yaklaşan öğeler en üstte yer alır.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
           <h3>Geçmiş ve istatistikler</h3>
           <p>Geçmişteki her değişimi, her birinin ne kadar dayandığını ve ortalama ömrü görün.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
           <h3>iCloud ile eşzamanlama</h3>
           <p>Öğeleriniz özel iCloud hesabınız üzerinden eşzamanlı kalır. Her şeyi tek aygıtta mı tutmak istiyorsunuz? Eşzamanlamayı kapatın.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
           <h3>Gizlilik öncelikli</h3>
           <p>Hesap yok, reklam yok, takip yok. Verileriniz aygıtlarınızda ve kendi iCloud’unuzda kalır.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="8" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
           <h3>Widget'lar</h3>
           <p>Sırada neyin değişmesi gerektiğini ana ekranda, kilitli ekranda veya Mac masaüstünde görün. Bir öğeye dokunarak Renew'da açın. Bir şeyi değiştirdiniz mi? Uygulamayı açmadan kaydetmek için onay işaretine dokunun.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18"/><path d="M6 12h12"/><path d="M10 19h4"/></svg>
           <h3>Kategoriler</h3>
           <p>Öğeleri Ev, Mutfak, Banyo, Araba, Evcil hayvanlar ve daha fazlasına ayırın; listenizi tek dokunuşla filtreleyin.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 10h18"/><path d="M8 2v4"/><path d="M16 2v4"/><path d="M12 13v5"/><path d="M9.5 15.5h5"/></svg>
           <h3>Takvim ve satın alma bağlantıları</h3>
           <p>Değiştirme tarihini takviminize ekleyin ve her yenisini nereden aldığınızın bağlantısını kaydedin.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg>
           <h3>Siri ve Kestirmeler</h3>
           <p>Değişimi sesle kaydedin veya “Renew uygulamasında sırada ne var” diye sorun. Tüm eylemler kendi kestirmelerinizde de kullanıma hazır.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
           <h3>Spotlight</h3>
           <p>Ana ekrandan bir öğeyi arayın ve doğrudan Renew'da açın.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg>
           <h3>Kendi dilinizde</h3>
           <p>Renew, Arapça ve Rusça dahil 13 dil konuşuyor.</p>
@@ -179,38 +245,38 @@
 
   <section class="showcase">
     <div class="wrap showcase-grid">
-      <figure><img src="../img/tr/iphone-widget.jpg" alt="iPhone ana ekranında Renew'un Sıradaki değişim widget'ı; buzdolabı su filtresi, mutfak süngeri ve tıraş bıçakları listeleniyor" loading="lazy" width="660" height="1434"><figcaption>Ana ekranda Sıradaki değişim widget'ı</figcaption></figure>
-      <figure><img src="../img/tr/iphone-detail.jpg" alt="Renew’da 92 günü kalmış bir elektrikli diş fırçası başlığı" loading="lazy" width="660" height="1434"><figcaption>Her öğenin kendi geri sayımı var</figcaption></figure>
-      <figure><img src="../img/tr/iphone-add.jpg" alt="Renew’daki hava temizleyici filtresi ve duş filtresi gibi hazır öğeler listesi" loading="lazy" width="660" height="1434"><figcaption>Başlamak için 60'tan fazla hazır öğe</figcaption></figure>
-      <figure><img src="../img/tr/iphone-dark.jpg" alt="Karanlık modda Renew; 6 gün gecikmiş bir buzdolabı su filtresi" loading="lazy" width="660" height="1434"><figcaption>Açık ve koyu görünüm</figcaption></figure>
+      <figure class="reveal"><img src="../img/tr/iphone-widget.jpg" alt="iPhone ana ekranında Renew'un Sıradaki değişim widget'ı; buzdolabı su filtresi, mutfak süngeri ve tıraş bıçakları listeleniyor" loading="lazy" width="660" height="1434"><figcaption>Ana ekranda Sıradaki değişim widget'ı</figcaption></figure>
+      <figure class="reveal"><img src="../img/tr/iphone-detail.jpg" alt="Renew’da 92 günü kalmış bir elektrikli diş fırçası başlığı" loading="lazy" width="660" height="1434"><figcaption>Her öğenin kendi geri sayımı var</figcaption></figure>
+      <figure class="reveal"><img src="../img/tr/iphone-add.jpg" alt="Renew’daki hava temizleyici filtresi ve duş filtresi gibi hazır öğeler listesi" loading="lazy" width="660" height="1434"><figcaption>Başlamak için 60'tan fazla hazır öğe</figcaption></figure>
+      <figure class="reveal"><img src="../img/tr/iphone-dark.jpg" alt="Karanlık modda Renew; 6 gün gecikmiş bir buzdolabı su filtresi" loading="lazy" width="660" height="1434"><figcaption>Açık ve koyu görünüm</figcaption></figure>
     </div>
   </section>
 
   <section id="devices" class="section">
     <div class="wrap">
-      <h2 class="section-title">Her ekran için tek uygulama</h2>
-      <p class="section-lead">Bir kez satın alın, Renew’u iPhone, iPad ve Mac’inizde kullanın. Her birinde yerel bir uygulama, iCloud ile eşzamanlı.</p>
+      <h2 class="section-title reveal">Her ekran için tek uygulama</h2>
+      <p class="section-lead reveal">Bir kez satın alın, Renew’u iPhone, iPad ve Mac’inizde kullanın. Her birinde yerel bir uygulama, iCloud ile eşzamanlı.</p>
 
       <div class="device-row">
-        <figure class="device mac">
+        <figure class="device mac reveal">
           <img src="../img/tr/mac-dark.jpg" alt="Mac’te karanlık modda, liste ve bir öğe yan yana Renew" loading="lazy" width="1600" height="1000">
           <figcaption><strong>Mac</strong>Kenar çubuğu ve kendi Ayarlar penceresi olan yerel bir Mac uygulaması.</figcaption>
         </figure>
-        <figure class="device ipad">
-          <img src="../img/tr/ipad-detail.jpg" alt="iPad’de liste ve bir öğe yan yana Renew" loading="lazy" width="1100" height="1466">
+        <figure class="device ipad reveal">
+          <img src="../img/tr/ipad-detail.jpg" alt="iPad’de liste ve bir öğe yan yana Renew" loading="lazy" width="1100" height="1467">
           <figcaption><strong>iPad</strong>Listeniz ve seçtiğiniz öğe yan yana.</figcaption>
         </figure>
       </div>
 
-      <div class="duo">
+      <div class="duo reveal">
         <div class="duo-text">
-          <p class="eyebrow">Yeni</p>
+          <p class="eyebrow">Katlanabilir</p>
           <h3>iPhone Duo için tasarlandı</h3>
-          <p>Katlıyken Renew listenizi dış ekranda gösterir. Açtığınızda en acil öğe listenin hemen yanında açılır. Yeniden katladığınızda listenize dönersiniz.</p>
+          <p>Katlıyken Renew listenizi dış ekranda gösterir. Açtığınızda Genel bakış listenin hemen yanında açılır. Yeniden katladığınızda listenize dönersiniz.</p>
         </div>
         <div class="duo-art">
           <figure><img src="../img/tr/duo-outer.jpg" alt="iPhone Duo’nun dış ekranında Renew" loading="lazy" width="560" height="815"><figcaption>Katlı</figcaption></figure>
-          <figure><img src="../img/tr/duo-inner.jpg" alt="Açık iPhone Duo’da liste ve bir öğe yan yana Renew" loading="lazy" width="1200" height="844"><figcaption>Açık</figcaption></figure>
+          <figure><img src="../img/tr/duo-inner.jpg" alt="Açık iPhone Duo'da Renew: liste ve Genel bakış yan yana" loading="lazy" width="1200" height="844"><figcaption>Açık</figcaption></figure>
         </div>
       </div>
     </div>
@@ -261,7 +327,7 @@
   </section>
 
   <section class="section privacy-band">
-    <div class="wrap privacy-inner">
+    <div class="wrap privacy-inner reveal">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/></svg>
       <div>
         <h2>Verileriniz sizindir</h2>
@@ -270,10 +336,18 @@
     </div>
   </section>
 
-  <section id="support" class="section">
-    <div class="wrap support-inner">
-      <h2 class="section-title">Sorunuz ya da fikriniz mi var?</h2>
-      <p class="section-lead"><a href="support.html">Sık sorulan soruları</a> okuyun ya da bir hatayı bildirmek veya özellik önermek için <a href="https://github.com/ehcrea/renew-site/issues">bir kayıt açın</a> (İngilizce).</p>
+  <section class="final">
+    <div class="wrap final-inner reveal">
+      <img src="../icon.png" alt="" width="96" height="96">
+      <h2>Bugün tek bir filtreyle başlayın.</h2>
+      <p>iPhone, iPad ve Mac için tek satın alma. Abonelik yok, hesap yok, reklam yok.</p>
+      <div class="cta">
+          <a class="store-btn" href="https://apps.apple.com/app/id6824169435" aria-label="App Store’dan İndirin">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.6 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.3-.88-2.28-3.52zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.93.58-2.55 1.31-.56.64-1.05 1.68-.92 2.67.97.08 1.96-.49 2.57-1.22z"/></svg>
+            <span><small>App Store’dan</small>İndirin</span>
+          </a>
+      </div>
+      <p class="support-line"><a href="support.html">Sık sorulan soruları</a> okuyun ya da bir hatayı bildirmek veya özellik önermek için <a href="https://github.com/ehcrea/renew-site/issues">bir kayıt açın</a> (İngilizce).</p>
     </div>
   </section>
 </main>
@@ -301,6 +375,66 @@
       try { localStorage.setItem('renew-lang', a.dataset.lang); } catch (e) {}
     });
   });
+
+  (function () {
+    var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var io = 'IntersectionObserver' in window;
+
+    // Fade sections in as they scroll into view.
+    var items = document.querySelectorAll('.reveal');
+    if (calm || !io) {
+      items.forEach(function (el) { el.classList.add('in'); });
+    } else {
+      document.documentElement.classList.add('js-reveal');
+      var seen = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); }
+        });
+      }, { rootMargin: '0px 0px -8% 0px' });
+      items.forEach(function (el) { seen.observe(el); });
+    }
+
+    // The hero ring: life runs out, the item is replaced, the ring fills up again.
+    var card = document.querySelector('.ring-card');
+    if (card && !calm) {
+      var fill = card.querySelector('.ring-fill'), num = card.querySelector('.ring-num b');
+      var FULL = 182, t0 = null;
+      var color = function (f) { return f > 0.3 ? 'var(--ok)' : f > 0.1 ? 'var(--soon)' : 'var(--late)'; };
+      var frame = function (now) {
+        if (t0 === null) t0 = now;
+        var t = ((now - t0) / 1000) % 7, f;
+        if (t < 4.2) { f = 1 - t / 4.2; card.classList.remove('done'); }
+        else if (t < 5.2) { f = 0; card.classList.add('done'); }
+        else { var k = Math.min(1, (t - 5.2) / 0.9); f = 1 - Math.pow(1 - k, 3); }
+        fill.style.strokeDashoffset = (100 - f * 100).toFixed(2);
+        fill.style.stroke = color(f);
+        num.textContent = Math.round(f * FULL);
+        requestAnimationFrame(frame);
+      };
+      requestAnimationFrame(frame);
+    }
+
+    // The preview video plays (muted) while it's on screen.
+    var video = document.getElementById('preview');
+    if (video) {
+      if (io && !calm) {
+        new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { video.play().catch(function () {}); } else { video.pause(); }
+          });
+        }, { threshold: 0.35 }).observe(video);
+      } else {
+        video.controls = true;
+      }
+      var sound = document.querySelector('.sound');
+      sound.addEventListener('click', function () {
+        video.muted = !video.muted;
+        if (!video.muted) video.play().catch(function () {});
+        sound.setAttribute('aria-pressed', String(!video.muted));
+        sound.setAttribute('aria-label', video.muted ? sound.dataset.on : sound.dataset.off);
+      });
+    }
+  })();
 </script>
 </body>
 </html>
